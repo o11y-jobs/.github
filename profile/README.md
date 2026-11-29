@@ -6,7 +6,7 @@ _Last updated: 2026-11-29 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Senior Software Engineer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-engineer-serverless-platform-control-plane-elastic-274523?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
+| [Senior Software Engineer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-engineer-serverless-platform-control-plane-elastic-423011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece · €61k – €97k |
 | [Senior Software Developer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-developer-serverless-platform-control-plane-elastic-422866?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Canada · CA$128k – CA$203k |
 | [Growth Engineer, Open Source](https://o11y.jobs/jobs/growth-engineer-open-source-signoz-4c694d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SigNoz | India |
 | [Cloud Engineer, AI Evaluation Scenarios (Remote, Contract, $85–$165/hr) — AfterQuery via AI Gig Scout](https://o11y.jobs/jobs/cloud-engineer-ai-evaluation-scenarios-remote-contract-85-165-hr-afterquery-via--afterquery-via-ai-gig-scout-bf4abe?utm_source=github&utm_medium=repo&utm_campaign=jobs) | AfterQuery (via AI Gig Scout) | Remote · $85 – $165 |

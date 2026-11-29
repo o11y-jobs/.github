@@ -2,10 +2,12 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-11-28 · 100 open roles_
+_Last updated: 2026-11-29 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Software Engineer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-engineer-serverless-platform-control-plane-elastic-274523?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
+| [Senior Software Developer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-developer-serverless-platform-control-plane-elastic-422866?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Canada · CA$128k – CA$203k |
 | [Growth Engineer, Open Source](https://o11y.jobs/jobs/growth-engineer-open-source-signoz-4c694d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SigNoz | India |
 | [Cloud Engineer, AI Evaluation Scenarios (Remote, Contract, $85–$165/hr) — AfterQuery via AI Gig Scout](https://o11y.jobs/jobs/cloud-engineer-ai-evaluation-scenarios-remote-contract-85-165-hr-afterquery-via--afterquery-via-ai-gig-scout-bf4abe?utm_source=github&utm_medium=repo&utm_campaign=jobs) | AfterQuery (via AI Gig Scout) | Remote · $85 – $165 |
 | [Software Engineering Technical Leader - Splunk (fixed-term, 12 months)](https://o11y.jobs/jobs/software-engineering-technical-leader-splunk-fixed-term-12-months-splunk-031044?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
@@ -104,8 +106,6 @@ _Last updated: 2026-11-28 · 100 open roles_
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-thought-machine-2e5fd6?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Thought Machine | Remote |
 | [Senior SOC Engineer - Security Engineering](https://o11y.jobs/jobs/senior-soc-engineer-security-engineering-solarwinds-423005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Manila, Philippines |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Staff Site Reliability Engineer - IDaaS](https://o11y.jobs/jobs/staff-site-reliability-engineer-idaas-okta-071442?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Toronto, ON, Canada · CA$168k – CA$231k |
-| [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-sentry-0f616a?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sentry | Remote · CA$210k – CA$250k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

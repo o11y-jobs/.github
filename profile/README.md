@@ -6,8 +6,13 @@ _Last updated: 2026-11-30 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Software Engineer 2](https://o11y.jobs/jobs/software-engineer-2-new-relic-056008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
+| [Senior Software Engineer - Node - Search Inference - Platform](https://o11y.jobs/jobs/senior-software-engineer-node-search-inference-platform-elastic-429139?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
+| [DevOps Engineer, Developer Relations](https://o11y.jobs/jobs/devops-engineer-developer-relations-vultr-0a017e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote |
+| [Founders Associate (Product)](https://o11y.jobs/jobs/product-operations-associate-incident-io-c3e80d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | Remote · $55k – $76k |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Software Engineer 2](https://o11y.jobs/jobs/software-engineer-2-new-relic-056008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
+| [Senior Software Engineer - Builder Experience - Platform Engineering Productivity](https://o11y.jobs/jobs/senior-software-engineer-builder-experience-platform-engineering-productivity-elastic-412060?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
+| [Software Engineer - SRE/Devops, CI/CD, Jenkins, Github - 7 to 10 years - Bangalore](https://o11y.jobs/jobs/software-engineer-sre-devops-ci-cd-jenkins-github-7-to-10-years-bangalore-splunk-031313?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Infra Engineer](https://o11y.jobs/jobs/infra-engineer-groundcover-aba47?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Senior Software Engineer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-engineer-serverless-platform-control-plane-elastic-423011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece · €61k – €97k |
 | [Senior Software Developer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-developer-serverless-platform-control-plane-elastic-422866?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Canada · CA$128k – CA$203k |
@@ -54,7 +59,6 @@ _Last updated: 2026-11-30 · 100 open roles_
 | [Infrastructure Engineer, Workflow Engine](https://o11y.jobs/jobs/infrastructure-engineer-workflow-engine-stripe-414532?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Stripe | Seattle, WA  · $157k – $235k |
 | [Staff Observability Infrastructure Engineer](https://o11y.jobs/jobs/staff-observability-infrastructure-engineer-okta-359929?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $206k – $283k |
 | [Enterprise Platform Engineer, EMEA](https://o11y.jobs/jobs/enterprise-platform-engineer-emea-abnormal-ai-310003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Abnormal AI | Remote |
-| [Senior Full-Stack Engineer, Growth (React, TypeScript, Go/Java)](https://o11y.jobs/jobs/senior-full-stack-engineer-growth-react-typescript-go-java-dash0-f6e613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Dash0 | Remote |
 | [Senior Site Reliability Engineer - Kubernetes & AWS](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-okta-255907?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Bengaluru |
 | [Production Engineer, Infrastructure](https://o11y.jobs/jobs/production-engineer-infrastructure-mercor-2ef383?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Mercor | San Francisco · $160k – $500k |
 | [Partner Alliance Manager -  Splunk PBST](https://o11y.jobs/jobs/partner-alliance-manager-splunk-pbst-splunk-322791?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Remote · $275k – $460k |
@@ -102,10 +106,6 @@ _Last updated: 2026-11-30 · 100 open roles_
 | [Lead IT Systems Engineer](https://o11y.jobs/jobs/lead-it-systems-engineer-elastic-395756?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States |
 | [Infrastructure Operations Engineer / SRE](https://o11y.jobs/jobs/infrastructure-operations-engineer-sre-tenstorrent-289007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland |
 | [Senior Product Engineer (Incident Response, remote)](https://o11y.jobs/jobs/senior-product-engineer-incident-response-remote-checkly-b8ff79?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Checkly | Remote · €79k – €107k |
-| [Senior Frontend Engineer, Foundations](https://o11y.jobs/jobs/senior-frontend-engineer-foundations-netbox-labs-c535f3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | NetBox Labs | Remote · $85k – $195k |
-| [Storage Platform Engineer](https://o11y.jobs/jobs/storage-platform-engineer-supabase-8e569e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
-| [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-thought-machine-2e5fd6?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Thought Machine | Remote |
-| [Senior SOC Engineer - Security Engineering](https://o11y.jobs/jobs/senior-soc-engineer-security-engineering-solarwinds-423005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Manila, Philippines |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

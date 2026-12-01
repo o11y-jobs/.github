@@ -6,15 +6,17 @@ _Last updated: 2026-12-01 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Integrations Architect, Enterprise Applications](https://o11y.jobs/jobs/integrations-architect-enterprise-applications-solarwinds-612005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Austin, Texas |
+| [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-logicmonitor-430676?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LogicMonitor | San Francisco, CA · $158k – $218k |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-203008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 | [Site Reliability Engineer - Platform Infrastructure](https://o11y.jobs/jobs/site-reliability-engineer-platform-infrastructure-elastic-412096?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $230k |
 | [Integration Reliability Engineer, Payment Intelligence](https://o11y.jobs/jobs/integration-reliability-engineer-payment-intelligence-stripe-429801?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Stripe | Toronto |
 | [Research Science Intern (PhD)](https://o11y.jobs/jobs/research-science-intern-phd-datadog-288916?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $110k – $135k |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Software Engineer - Node - Search Inference - Platform](https://o11y.jobs/jobs/senior-software-engineer-node-search-inference-platform-elastic-429139?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
 | [DevOps Engineer, Developer Relations](https://o11y.jobs/jobs/devops-engineer-developer-relations-vultr-0a017e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote |
 | [Founders Associate (Product)](https://o11y.jobs/jobs/product-operations-associate-incident-io-c3e80d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | Remote · $55k – $76k |
 | [Software Engineer 2](https://o11y.jobs/jobs/software-engineer-2-new-relic-056008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
-| [Senior Software Engineer - Builder Experience - Platform Engineering Productivity](https://o11y.jobs/jobs/senior-software-engineer-builder-experience-platform-engineering-productivity-elastic-412060?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Software Engineer - SRE/Devops, CI/CD, Jenkins, Github - 7 to 10 years - Bangalore](https://o11y.jobs/jobs/software-engineer-sre-devops-ci-cd-jenkins-github-7-to-10-years-bangalore-splunk-031313?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Infra Engineer](https://o11y.jobs/jobs/infra-engineer-groundcover-aba47?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Senior Software Engineer - Serverless - Platform Control Plane](https://o11y.jobs/jobs/senior-software-engineer-serverless-platform-control-plane-elastic-423011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece · €61k – €97k |
@@ -39,7 +41,7 @@ _Last updated: 2026-12-01 · 100 open roles_
 | [Software Developer](https://o11y.jobs/jobs/software-developer-splunk-030392?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Vancouver, British Columbia, Canada |
 | [Senior Technical Account Engineer](https://o11y.jobs/jobs/senior-technical-account-engineer-sumo-logic-418201?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | San José, Costa Rica |
 | [Senior Developer Advocate, OpenTelemetry](https://o11y.jobs/jobs/senior-developer-advocate-opentelemetry-datadog-418089?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote · $172k – $215k |
-| [Vice President, Technical Solutions Operations](https://o11y.jobs/jobs/vice-president-technical-solutions-operations-datadog-414502?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | San Francisco, California, USA · $275k – $350k |
+| [Vice President, Technical Solutions Operations](https://o11y.jobs/jobs/vice-president-technical-solutions-operations-datadog-414502?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA; San Francisco, California, USA · $275k – $350k |
 | [Engineering Manager](https://o11y.jobs/jobs/engineering-manager-incident-io-1f7a1e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | London · £125k – £160k |
 | [Senior Site Reliability Engineer - AUS](https://o11y.jobs/jobs/senior-site-reliability-engineer-aus-teleport-22ea2b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Teleport | Remote · A$216k – A$294k |
 | [Cloud Platform Engineer Intern (San Jose)](https://o11y.jobs/jobs/cloud-platform-engineer-intern-san-jose-sambanova-352004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | San Jose, California, United States |
@@ -104,8 +106,6 @@ _Last updated: 2026-12-01 · 100 open roles_
 | [Senior Automation Engineer](https://o11y.jobs/jobs/enterprise-automation-engineer-datadog-404061?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $150k – $191k |
 | [Senior Engineering Manager, Grafana Data Visualization \| Canada \| Remote](https://o11y.jobs/jobs/senior-engineering-manager-grafana-data-visualization-canada-remote-grafana-labs-531004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · CA$219k – CA$263k |
 | [Senior Engineering Manager, Grafana Data Visualization \| USA \| Remote](https://o11y.jobs/jobs/senior-engineering-manager-grafana-data-visualization-usa-remote-grafana-labs-529004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · $215k – $258k |
-| [Lead IT Systems Engineer](https://o11y.jobs/jobs/lead-it-systems-engineer-elastic-395756?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States |
-| [Infrastructure Operations Engineer / SRE](https://o11y.jobs/jobs/infrastructure-operations-engineer-sre-tenstorrent-289007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

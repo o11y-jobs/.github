@@ -6,14 +6,16 @@ _Last updated: 2026-12-01 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-619007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Staff DevOps Engineer - Platform Engineering (AI Security)](https://o11y.jobs/jobs/staff-devops-engineer-platform-engineering-ai-security-zscaler-629007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $164k – $205k |
+| [Technical Systems Engineer](https://o11y.jobs/jobs/technical-systems-engineer-splunk-269861?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Cloud Engineer - Backend (Java/Python, Kafka, Microservices, REST APIs, Database Management, Kubernetes, Docker, Jenkins) (4- 8 Years)](https://o11y.jobs/jobs/cloud-engineer-backend-java-python-kafka-microservices-rest-apis-database-manage-splunk-030980?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Senior Software Engineering Manager, AI Data Management - Splunk](https://o11y.jobs/jobs/senior-software-engineering-manager-ai-data-management-splunk-splunk-321641?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
 | [Site Reliability Engineer Platforms  Hybrid](https://o11y.jobs/jobs/site-reliability-engineer-platforms-hybrid-splunk-317881?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US · $149k – $282k |
 | [Integrations Architect, Enterprise Applications](https://o11y.jobs/jobs/integrations-architect-enterprise-applications-solarwinds-612005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Austin, Texas |
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-logicmonitor-430676?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LogicMonitor | San Francisco, CA · $158k – $218k |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-203008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 | [Site Reliability Engineer - Platform Infrastructure](https://o11y.jobs/jobs/site-reliability-engineer-platform-infrastructure-elastic-412096?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $230k |
 | [Integration Reliability Engineer, Payment Intelligence](https://o11y.jobs/jobs/integration-reliability-engineer-payment-intelligence-stripe-429801?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Stripe | Toronto |
@@ -35,7 +37,6 @@ _Last updated: 2026-12-01 · 100 open roles_
 | [Software Engineer, Intern (Summer 2027)](https://o11y.jobs/jobs/software-engineer-intern-summer-2027-sentry-a235a2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sentry | Remote · €3k |
 | [Platform Engineer - Database](https://o11y.jobs/jobs/platform-engineer-database-supabase-4d0bf9?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-solarwinds-325005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Bangalore, India |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Backend Engineer - Alerting](https://o11y.jobs/jobs/backend-engineer-alerting-coralogix-1be5c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
@@ -105,7 +106,6 @@ _Last updated: 2026-12-01 · 100 open roles_
 | [Senior Software Engineer (TypeScript) - Marketplaces, SSC](https://o11y.jobs/jobs/senior-software-engineer-typescript-marketplaces-ssc-elastic-405579?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €56k – €88k |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-okta-403862?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Toronto, ON, Canada · CA$168k – CA$231k |
 | [Software Engineer](https://o11y.jobs/jobs/software-engineer-splunk-031075?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | London, United Kingdom |
-| [DevOps / SRE / Infrastructure Engineer, AI Training (Remote US, Part-time, $80–$120/hr) — Mercor via AI Gig Scout](https://o11y.jobs/jobs/devops-sre-infrastructure-engineer-ai-training-remote-us-part-time-80-120-hr-mer-mercor-via-ai-gig-scout-711783?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Mercor (via AI Gig Scout) | Remote · $80 – $120 |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

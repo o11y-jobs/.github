@@ -6,6 +6,11 @@ _Last updated: 2026-12-02 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Site Reliability Engineer, Konnect](https://o11y.jobs/jobs/senior-site-reliability-engineer-konnect-kong-a69b88?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Kong | Remote · $130k – $180k |
+| [Senior Staff AWS Platform Engineer](https://o11y.jobs/jobs/staff-cloud-infrastructure-engineer-cerebras-408268?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cerebras | Remote |
+| [Staff AWS Platform Engineer](https://o11y.jobs/jobs/cloud-infrastructure-engineer-cerebras-49bac0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cerebras | Remote |
+| [Data Engineer](https://o11y.jobs/jobs/data-engineer-fullstory-809ce0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | FullStory | Remote · $115k – $125k |
+| [Security Engineer - Incident Management](https://o11y.jobs/jobs/security-engineer-incident-management-spotify-742e86?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Spotify | Remote |
 | [Senior Member of Technical Staff (Sr. Reliability Engineer)](https://o11y.jobs/jobs/senior-member-of-technical-staff-sr-reliability-engineer-cerebras-820952?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cerebras | Remote · $250k – $265k |
 | [Senior Security Research Engineer, MLOps](https://o11y.jobs/jobs/senior-security-research-engineer-mlops-elastic-412102?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Manager, Site Reliability Engineer](https://o11y.jobs/jobs/manager-site-reliability-engineer-okta-432323?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Bengaluru |
@@ -101,11 +106,6 @@ _Last updated: 2026-12-02 · 100 open roles_
 | [Senior Software Engineer - Vector Search - Elasticsearch](https://o11y.jobs/jobs/senior-software-engineer-vector-search-elasticsearch-elastic-406174?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
 | [Principal Production Engineer](https://o11y.jobs/jobs/principal-production-engineer-zscaler-529007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $212k – $265k |
 | [Staff Software Engineer, Tech Lead - NetBox Core](https://o11y.jobs/jobs/staff-software-engineer-tech-lead-netbox-core-netbox-labs-d34c5d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | NetBox Labs | Remote · $110k – $240k |
-| [Staff Field Engineer \| Canada \| Remote](https://o11y.jobs/jobs/staff-field-engineer-canada-remote-grafana-labs-173004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
-| [Engineering Manager - Grafana Infrastructure \| USA \| Remote](https://o11y.jobs/jobs/engineering-manager-grafana-infrastructure-remote-usa-grafana-labs-134004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · $189k – $227k |
-| [Engineering Manager - Grafana Infrastructure \| Canada \| Remote](https://o11y.jobs/jobs/engineering-manager-grafana-infrastructure-remote-canada-grafana-labs-139004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · CA$193k – CA$231k |
-| [Engineering Manager - Grafana Infrastructure \| UK \| Remote](https://o11y.jobs/jobs/engineering-manager-grafana-infrastructure-remote-uk-grafana-labs-141004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · £107k – £128k |
-| [Engineering Manager - Grafana Infrastructure \| Spain \| Remote](https://o11y.jobs/jobs/engineering-manager-grafana-infrastructure-remote-spain-grafana-labs-147004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €97k – €116k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

@@ -2,12 +2,14 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-02 · 100 open roles_
+_Last updated: 2026-12-03 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Principal Software Engineer (Java) - Security - Elasticsearch](https://o11y.jobs/jobs/principal-software-engineer-java-security-elasticsearch-elastic-438487?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Spain · €80k – €127k |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
-| [Software Engineer II](https://o11y.jobs/jobs/software-engineer-ii-sumo-logic-437035?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | Hybrid |
+| [Software Engineering Manager - Search Relevance - Elasticsearch](https://o11y.jobs/jobs/software-engineering-manager-search-relevance-elasticsearch-elastic-438073?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Switzerland |
+| [Senior Software Engineer I](https://o11y.jobs/jobs/senior-software-engineer-i-sumo-logic-437563?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | Hybrid |
 | [Software Engineering Manager, Data pipeline](https://o11y.jobs/jobs/software-engineer-team-leader-data-pipeline-coralogix-2d55b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer - Databases SRE \| Sweden \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-sweden-remote-grafana-labs-264004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Senior Software Engineer - Databases SRE \| Gemany \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-gemany-remote-grafana-labs-263004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €100k – €120k |
@@ -15,7 +17,6 @@ _Last updated: 2026-12-02 · 100 open roles_
 | [Senior Software Engineer - Databases SRE \| Ireland \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-ireland-remote-grafana-labs-261004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €107k – €129k |
 | [Senior Software Engineer - Databases SRE \| UK \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-uk-remote-grafana-labs-937004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · £95k – £113k |
 | [Backend Engineer-  Infrastructure Team](https://o11y.jobs/jobs/backend-engineer-infrastructure-team-logz-io-55b53a?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Logz.io | Remote |
-| [Senior Software Engineer I](https://o11y.jobs/jobs/senior-software-engineer-i-sumo-logic-436687?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | Remote |
 | [Staff Site Reliability Engineer - AUS](https://o11y.jobs/jobs/staff-site-reliability-engineer-aus-teleport-d83daf?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Teleport | Remote · A$216k – A$294k |
 | [Senior Software Engineer, Developer Platform](https://o11y.jobs/jobs/senior-software-engineer-developer-platform-splunk-032335?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 3 Locations |
 | [Senior Site Reliability Engineer, Konnect](https://o11y.jobs/jobs/senior-site-reliability-engineer-konnect-kong-a69b88?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Kong | Remote · $130k – $180k |
@@ -53,7 +54,6 @@ _Last updated: 2026-12-02 · 100 open roles_
 | [Graduate Site Reliability Engineer](https://o11y.jobs/jobs/graduate-site-reliability-engineer-splunk-033056?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | London, United Kingdom |
 | [Site Reliability Engineer - Devops, AWS, Python/GO -  8 to 10 years](https://o11y.jobs/jobs/site-reliability-engineer-devops-aws-python-go-8-to-10-years-splunk-028704?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Director of Infrastructure Engineering (Remote, Full-time, $230k–$260k/yr) — Micro1 via AI Gig Scout](https://o11y.jobs/jobs/director-of-infrastructure-engineering-remote-full-time-230k-260k-yr-micro1-via--micro1-via-ai-gig-scout-8ba74d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Micro1 (via AI Gig Scout) | Remote · $230k – $260k |
-| [Software Engineer, Intern (Summer 2027)](https://o11y.jobs/jobs/software-engineer-intern-summer-2027-sentry-a235a2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sentry | Remote · €3k |
 | [Platform Engineer - Database](https://o11y.jobs/jobs/platform-engineer-database-supabase-4d0bf9?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-solarwinds-325005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Bangalore, India |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |

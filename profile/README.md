@@ -6,8 +6,13 @@ _Last updated: 2026-12-04 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Full Stack Engineer II - Observability](https://o11y.jobs/jobs/full-stack-engineer-ii-observability-elastic-446124?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
+| [Software Engineer II (Go) - Observability - Integrations](https://o11y.jobs/jobs/software-engineer-ii-go-observability-integrations-elastic-446116?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
+| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Engineering Manager, Infrastructure Platform](https://o11y.jobs/jobs/senior-engineering-manager-infrastructure-platform-coralogix-3c47e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Cloud Engineer](https://o11y.jobs/jobs/cloud-engineer-splunk-316491?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Proposal Manager](https://o11y.jobs/jobs/proposal-manager-splunk-029454?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Heredia, Costa Rica |
 | [Sr Staff Site Reliability Engineer (Production Engineer)- Federal](https://o11y.jobs/jobs/sr-staff-site-reliability-engineer-production-engineer-federal-zscaler-470007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $164k – $205k |
@@ -40,7 +45,6 @@ _Last updated: 2026-12-04 · 100 open roles_
 | [Staff+ Site Reliability Engineer, Fleet & Capacity](https://o11y.jobs/jobs/staff-site-reliability-engineer-fleet-capacity-anthropic-333008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Anthropic | San Francisco, CA \| New York City, NY \| Seattle, WA |
 | [Principal Software Engineer (Java) - Security - Elasticsearch](https://o11y.jobs/jobs/principal-software-engineer-java-security-elasticsearch-elastic-438487?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Spain · €80k – €127k |
 | [Software Engineering Manager - Search Relevance - Elasticsearch](https://o11y.jobs/jobs/software-engineering-manager-search-relevance-elasticsearch-elastic-438073?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Switzerland |
-| [Senior Software Engineer I](https://o11y.jobs/jobs/senior-software-engineer-i-sumo-logic-437563?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | Hybrid |
 | [Software Engineering Manager, Data pipeline](https://o11y.jobs/jobs/software-engineer-team-leader-data-pipeline-coralogix-2d55b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer - Databases SRE \| Sweden \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-sweden-remote-grafana-labs-264004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Senior Software Engineer - Databases SRE \| Gemany \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-gemany-remote-grafana-labs-263004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €100k – €120k |
@@ -48,6 +52,7 @@ _Last updated: 2026-12-04 · 100 open roles_
 | [Senior Software Engineer - Databases SRE \| Ireland \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-ireland-remote-grafana-labs-261004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €107k – €129k |
 | [Senior Software Engineer - Databases SRE \| UK \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-uk-remote-grafana-labs-937004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · £95k – £113k |
 | [Backend Engineer-  Infrastructure Team](https://o11y.jobs/jobs/backend-engineer-infrastructure-team-logz-io-55b53a?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Logz.io | Remote |
+| [Senior Software Engineer I](https://o11y.jobs/jobs/senior-software-engineer-i-sumo-logic-436687?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | Remote |
 | [Staff Site Reliability Engineer - AUS](https://o11y.jobs/jobs/staff-site-reliability-engineer-aus-teleport-d83daf?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Teleport | Remote · A$216k – A$294k |
 | [Senior Site Reliability Engineer, Konnect](https://o11y.jobs/jobs/senior-site-reliability-engineer-konnect-kong-a69b88?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Kong | Remote · $130k – $180k |
 | [Senior Staff AWS Platform Engineer](https://o11y.jobs/jobs/staff-cloud-infrastructure-engineer-cerebras-408268?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cerebras | Remote |
@@ -77,7 +82,6 @@ _Last updated: 2026-12-04 · 100 open roles_
 | [Platform Engineer - Database](https://o11y.jobs/jobs/platform-engineer-database-supabase-4d0bf9?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-solarwinds-325005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Bangalore, India |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Backend Engineer - Alerting](https://o11y.jobs/jobs/backend-engineer-alerting-coralogix-1be5c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Site Reliability Engineer (US - Pacific/mountain time)](https://o11y.jobs/jobs/site-reliability-engineer-us-pacific-time-posthog-6a26d4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PostHog | Remote |
 | [Senior Technical Account Engineer](https://o11y.jobs/jobs/senior-technical-account-engineer-sumo-logic-418201?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | San José, Costa Rica |
@@ -102,10 +106,6 @@ _Last updated: 2026-12-04 · 100 open roles_
 | [Senior Manager, Networking Monitoring](https://o11y.jobs/jobs/senior-manager-networking-monitoring-tensorwave-64d6ae?utm_source=github&utm_medium=repo&utm_campaign=jobs) | TensorWave | Remote |
 | [Staff Software Engineer, Observability](https://o11y.jobs/jobs/staff-software-engineer-observability-robinhood-412800?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Robinhood | Menlo Park, CA · $153k – $230k |
 | [Infrastructure Engineer, Workflow Engine](https://o11y.jobs/jobs/infrastructure-engineer-workflow-engine-stripe-414532?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Stripe | Seattle, WA  · $157k – $235k |
-| [Staff Observability Infrastructure Engineer](https://o11y.jobs/jobs/staff-observability-infrastructure-engineer-okta-359929?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $206k – $283k |
-| [Enterprise Platform Engineer, EMEA](https://o11y.jobs/jobs/enterprise-platform-engineer-emea-abnormal-ai-310003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Abnormal AI | Remote |
-| [Senior Site Reliability Engineer - Kubernetes & AWS](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-okta-255907?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Bengaluru |
-| [Production Engineer, Infrastructure](https://o11y.jobs/jobs/production-engineer-infrastructure-mercor-2ef383?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Mercor | San Francisco · $160k – $500k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

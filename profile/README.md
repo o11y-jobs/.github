@@ -6,6 +6,7 @@ _Last updated: 2026-12-05 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Customer Project Manager](https://o11y.jobs/jobs/customer-project-manager-splunk-030904?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Reliability Engineer-CX](https://o11y.jobs/jobs/reliability-engineer-cx-splunk-031222?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US |
 | [Staff Site Reliability Engineer (Remote)](https://o11y.jobs/jobs/staff-site-reliability-engineer-remote-splunk-032876?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 7 Locations |
@@ -17,7 +18,6 @@ _Last updated: 2026-12-05 · 100 open roles_
 | [Senior Software Engineer - Notifications Experience Team](https://o11y.jobs/jobs/senior-software-engineer-notifications-experience-team-pagerduty-690004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Toronto · CA$135k – CA$185k |
 | [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Network Monitoring - Senior Software Engineer](https://o11y.jobs/jobs/network-monitoring-senior-software-engineer-tensorwave-8246fd?utm_source=github&utm_medium=repo&utm_campaign=jobs) | TensorWave | Remote |
-| [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Staff Technical Program Manager, Observability](https://o11y.jobs/jobs/senior-staff-technical-program-manager-observability-cribl-764004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cribl | Remote · $153k – $239k |
 | [Cloud Platform Engineer Intern (India)](https://o11y.jobs/jobs/cloud-platform-engineer-intern-india-sambanova-382004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Bengaluru, Karnataka, India |

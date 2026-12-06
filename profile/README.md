@@ -2,10 +2,12 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-05 · 100 open roles_
+_Last updated: 2026-12-06 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Engineering Manager, Infrastructure Platform](https://o11y.jobs/jobs/senior-engineering-manager-infrastructure-platform-coralogix-3c47e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Customer Project Manager](https://o11y.jobs/jobs/customer-project-manager-splunk-030904?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Reliability Engineer-CX](https://o11y.jobs/jobs/reliability-engineer-cx-splunk-031222?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US · $138k – $256k |
@@ -16,7 +18,6 @@ _Last updated: 2026-12-05 · 100 open roles_
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Security Engineer, OT Incident Response](https://o11y.jobs/jobs/senior-security-engineer-ot-incident-response-coreweave-100006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA · $182k – $242k |
 | [Senior Software Engineer - Notifications Experience Team](https://o11y.jobs/jobs/senior-software-engineer-notifications-experience-team-pagerduty-690004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Toronto · CA$135k – CA$185k |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Network Monitoring - Senior Software Engineer](https://o11y.jobs/jobs/network-monitoring-senior-software-engineer-tensorwave-8246fd?utm_source=github&utm_medium=repo&utm_campaign=jobs) | TensorWave | Remote |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Staff Technical Program Manager, Observability](https://o11y.jobs/jobs/senior-staff-technical-program-manager-observability-cribl-764004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cribl | Remote · $153k – $239k |
@@ -26,7 +27,6 @@ _Last updated: 2026-12-05 · 100 open roles_
 | [Head of Fraud Investigations and Monitoring](https://o11y.jobs/jobs/head-of-fraud-investigations-and-monitoring-gocardless-441432?utm_source=github&utm_medium=repo&utm_campaign=jobs) | GoCardless | Riga, Latvia · €50k – €76k |
 | [Full Stack Engineer II - Observability](https://o11y.jobs/jobs/full-stack-engineer-ii-observability-elastic-446124?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
 | [Software Engineer II (Go) - Observability - Integrations](https://o11y.jobs/jobs/software-engineer-ii-go-observability-integrations-elastic-446116?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
-| [Senior Engineering Manager, Infrastructure Platform](https://o11y.jobs/jobs/senior-engineering-manager-infrastructure-platform-coralogix-3c47e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Cloud Engineer](https://o11y.jobs/jobs/cloud-engineer-splunk-316491?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Proposal Manager](https://o11y.jobs/jobs/proposal-manager-splunk-029454?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Heredia, Costa Rica |
 | [Sr Staff Site Reliability Engineer (Production Engineer)- Federal](https://o11y.jobs/jobs/sr-staff-site-reliability-engineer-production-engineer-federal-zscaler-470007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $164k – $205k |

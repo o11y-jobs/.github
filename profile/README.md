@@ -2,13 +2,13 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-06 · 100 open roles_
+_Last updated: 2026-12-07 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Engineering Manager, Infrastructure Platform](https://o11y.jobs/jobs/senior-engineering-manager-infrastructure-platform-coralogix-3c47e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Customer Project Manager](https://o11y.jobs/jobs/customer-project-manager-splunk-030904?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Reliability Engineer-CX](https://o11y.jobs/jobs/reliability-engineer-cx-splunk-031222?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US |
@@ -85,7 +85,6 @@ _Last updated: 2026-12-06 · 100 open roles_
 | [Senior Software Engineer - Node - Search Inference - Platform](https://o11y.jobs/jobs/senior-software-engineer-node-search-inference-platform-elastic-429139?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
 | [DevOps Engineer, Developer Relations](https://o11y.jobs/jobs/devops-engineer-developer-relations-vultr-0a017e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote |
 | [Founders Associate (Product)](https://o11y.jobs/jobs/product-operations-associate-incident-io-c3e80d?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | Remote · £55k – £76k |
-| [Software Engineer 2](https://o11y.jobs/jobs/software-engineer-2-new-relic-056008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Senior Platform Engineer - Developer Productivity](https://o11y.jobs/jobs/senior-software-engineer-builder-experience-platform-engineering-productivity-elastic-412060?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Software Engineer - SRE/Devops, CI/CD, Jenkins, Github - 7 to 10 years - Bangalore](https://o11y.jobs/jobs/software-engineer-sre-devops-ci-cd-jenkins-github-7-to-10-years-bangalore-splunk-031313?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Infra Engineer](https://o11y.jobs/jobs/infra-engineer-groundcover-aba47?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-06 · 100 open roles_
 | [Senior Technical Account Engineer](https://o11y.jobs/jobs/senior-technical-account-engineer-sumo-logic-418201?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | San José, Costa Rica |
 | [Senior Developer Advocate, OpenTelemetry](https://o11y.jobs/jobs/senior-developer-advocate-opentelemetry-datadog-418089?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote · $172k – $215k |
 | [Vice President, Technical Solutions Operations](https://o11y.jobs/jobs/vice-president-technical-solutions-operations-datadog-414502?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA; San Francisco, California, USA · $275k – $350k |
+| [Engineering Manager](https://o11y.jobs/jobs/engineering-manager-incident-io-1f7a1e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | London · £125k – £160k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

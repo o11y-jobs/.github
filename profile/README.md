@@ -6,6 +6,7 @@ _Last updated: 2026-12-07 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
@@ -20,7 +21,6 @@ _Last updated: 2026-12-07 · 100 open roles_
 | [Senior Security Engineer, OT Incident Response](https://o11y.jobs/jobs/senior-security-engineer-ot-incident-response-coreweave-100006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA · $182k – $242k |
 | [Senior Software Engineer - Notifications Experience Team](https://o11y.jobs/jobs/senior-software-engineer-notifications-experience-team-pagerduty-690004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Toronto · CA$135k – CA$185k |
 | [Network Monitoring - Senior Software Engineer](https://o11y.jobs/jobs/network-monitoring-senior-software-engineer-tensorwave-8246fd?utm_source=github&utm_medium=repo&utm_campaign=jobs) | TensorWave | Remote |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Staff Technical Program Manager, Observability](https://o11y.jobs/jobs/senior-staff-technical-program-manager-observability-cribl-764004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cribl | Remote · $153k – $239k |
 | [Cloud Platform Engineer Intern (India)](https://o11y.jobs/jobs/cloud-platform-engineer-intern-india-sambanova-382004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Bengaluru, Karnataka, India |
 | [Software Engineer, Observability - Logging (Japan, Singapore)](https://o11y.jobs/jobs/software-engineer-observability-logging-japan-singapore-supabase-a60723?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |

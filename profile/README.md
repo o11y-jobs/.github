@@ -6,6 +6,8 @@ _Last updated: 2026-12-08 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Fullstack Software Engineer, AI Observability & Evals Platform](https://o11y.jobs/jobs/senior-fullstack-software-engineer-ai-observability-evals-platform-ny-langchain-0e22b4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $175k – $240k |
 | [DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior/Principal AI Platform Engineer, Foundation AI](https://o11y.jobs/jobs/senior-principal-ai-platform-engineer-foundation-ai-roblox-407613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $301k – $352k |
@@ -20,7 +22,6 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch](https://o11y.jobs/jobs/senior-software-engineer-storage-engine-database-internals-elasticsearch-elastic-418957?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Spain · €67k – €106k |
 | [Senior Software Developer - Storage Engine, Database Internals - Elasticsearch](https://o11y.jobs/jobs/senior-software-developer-storage-engine-database-internals-elasticsearch-elastic-418949?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Canada · CA$128k – CA$203k |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Customer Project Manager](https://o11y.jobs/jobs/customer-project-manager-splunk-030904?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Reliability Engineer-CX](https://o11y.jobs/jobs/reliability-engineer-cx-splunk-031222?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US |
@@ -105,7 +106,6 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Site Reliability Engineer (US - Pacific/mountain time)](https://o11y.jobs/jobs/site-reliability-engineer-us-pacific-time-posthog-6a26d4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PostHog | Remote |
 | [Consulting Engineering Technical Leader](https://o11y.jobs/jobs/consulting-engineering-technical-leader-splunk-252951?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Seattle, Washington, US · $165k – $272k |
 | [Senior Technical Account Engineer](https://o11y.jobs/jobs/senior-technical-account-engineer-sumo-logic-418201?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | San José, Costa Rica |
-| [Senior Developer Advocate, OpenTelemetry](https://o11y.jobs/jobs/senior-developer-advocate-opentelemetry-datadog-418089?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote · $172k – $215k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

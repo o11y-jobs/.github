@@ -6,8 +6,11 @@ _Last updated: 2026-12-08 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
 | [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior/Principal AI Platform Engineer, Foundation AI](https://o11y.jobs/jobs/senior-principal-ai-platform-engineer-foundation-ai-roblox-407613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $301k – $352k |
+| [UI Engineer](https://o11y.jobs/jobs/ui-engineer-forward-networks-929003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $180k – $200k |
+| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Infrastructure Engineer, Intelligent Platforms (all genders)](https://o11y.jobs/jobs/senior-infrastructure-engineer-intelligent-platforms-all-genders-hellofresh-437361?utm_source=github&utm_medium=repo&utm_campaign=jobs) | HelloFresh | Amsterdam, North Holland, Netherlands |
 | [Site Reliability Engineer, Platform Infrastructure](https://o11y.jobs/jobs/site-reliability-engineer-platform-infrastructure-elastic-457046?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Australia; India |
 | [Backend Engineer - Alerting](https://o11y.jobs/jobs/backend-engineer-alerting-coralogix-1be5c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
@@ -103,9 +106,6 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Consulting Engineering Technical Leader](https://o11y.jobs/jobs/consulting-engineering-technical-leader-splunk-252951?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Seattle, Washington, US · $165k – $272k |
 | [Senior Technical Account Engineer](https://o11y.jobs/jobs/senior-technical-account-engineer-sumo-logic-418201?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sumo Logic | San José, Costa Rica |
 | [Senior Developer Advocate, OpenTelemetry](https://o11y.jobs/jobs/senior-developer-advocate-opentelemetry-datadog-418089?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote · $172k – $215k |
-| [Vice President, Technical Solutions Operations](https://o11y.jobs/jobs/vice-president-technical-solutions-operations-datadog-414502?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA; San Francisco, California, USA · $275k – $350k |
-| [Engineering Manager](https://o11y.jobs/jobs/engineering-manager-incident-io-1f7a1e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | London · £125k – £160k |
-| [Cloud Platform Engineer Intern (San Jose)](https://o11y.jobs/jobs/cloud-platform-engineer-intern-san-jose-sambanova-352004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | San Jose, California, United States |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

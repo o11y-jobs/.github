@@ -6,12 +6,12 @@ _Last updated: 2026-12-09 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Salesforce Developer, Service Cloud](https://o11y.jobs/jobs/senior-salesforce-developer-service-cloud-new-relic-599008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Senior Software Engineer - IAM](https://o11y.jobs/jobs/senior-software-engineer-iam-new-relic-866008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Atlanta, Georgia, USA; Austin, Texas, USA; Chicago, Illinois, USA; Dallas, Texas, USA; Portland, Oregon, USA · $156k – $195k |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-okta-464418?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Washington D.C. · $184k – $253k |
 | [Site Reliability Engineer, Infrastructure & Security](https://o11y.jobs/jobs/site-reliability-engineer-infrastructure-security-scale-ai-821005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Scale AI | Washington, DC · $178k – $233k |
-| [Principal Software Engineer - AI Infrastructure](https://o11y.jobs/jobs/principal-software-engineer-ai-infrastructure-new-relic-399008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA · $207k – $259k |
 | [Sr Site Reliability Engineer](https://o11y.jobs/jobs/sr-site-reliability-engineer-okta-464073?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Washington D.C. · $156k – $215k |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Customer Reliability Engineer - Infrastructure - Ireland](https://o11y.jobs/jobs/customer-reliability-engineer-infrastructure-ireland-astronomer-c245f6?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Astronomer | Remote |
 | [Staff Software Engineer - SRE](https://o11y.jobs/jobs/staff-software-engineer-sre-datadog-462830?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
 | [Cloud Security Infrastructure Engineer](https://o11y.jobs/jobs/cloud-security-infrastructure-engineer-torq-577004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | United States |

@@ -2,15 +2,16 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-08 · 100 open roles_
+_Last updated: 2026-12-09 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-e9377?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Staff Software Engineer - SRE](https://o11y.jobs/jobs/staff-software-engineer-sre-datadog-462830?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
+| [Cloud Security Infrastructure Engineer](https://o11y.jobs/jobs/cloud-security-infrastructure-engineer-torq-577004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | United States |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Software Engineer, Platform Infrastructure](https://o11y.jobs/jobs/software-engineer-platform-infrastructure-elastic-462274?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | India |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Fullstack Software Engineer, AI Observability & Evals Platform](https://o11y.jobs/jobs/senior-fullstack-software-engineer-ai-observability-evals-platform-ny-langchain-0e22b4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $175k – $240k |
 | [Communications Manager (Remote)](https://o11y.jobs/jobs/communications-manager-remote-splunk-032115?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 4 Locations |
 | [Senior Software Engineer, Tokenomics](https://o11y.jobs/jobs/senior-software-engineer-tokenomics-splunk-032696?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
@@ -18,7 +19,6 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Software Engineer, Tokenomics](https://o11y.jobs/jobs/software-engineer-tokenomics-splunk-032445?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Software Engineering Technical Leader - Splunk (fixed-term, 12 months)](https://o11y.jobs/jobs/software-engineering-technical-leader-splunk-fixed-term-12-months-splunk-033949?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 3 Locations |
 | [DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
-| [Senior Software Engineer](https://o11y.jobs/jobs/senior-full-stack-engineer-coralogix-03b6e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior/Principal AI Platform Engineer, Foundation AI](https://o11y.jobs/jobs/senior-principal-ai-platform-engineer-foundation-ai-roblox-407613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $301k – $352k |
 | [UI Engineer](https://o11y.jobs/jobs/ui-engineer-forward-networks-929003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $180k – $200k |
 | [Senior Infrastructure Engineer, Intelligent Platforms (all genders)](https://o11y.jobs/jobs/senior-infrastructure-engineer-intelligent-platforms-all-genders-hellofresh-437361?utm_source=github&utm_medium=repo&utm_campaign=jobs) | HelloFresh | Bleiswijk, South Holland, Netherlands |
@@ -89,7 +89,6 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Site Reliability Engineer Platforms  Hybrid](https://o11y.jobs/jobs/site-reliability-engineer-platforms-hybrid-splunk-317881?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Integrations Architect, Enterprise Applications](https://o11y.jobs/jobs/integrations-architect-enterprise-applications-solarwinds-612005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Austin, Texas |
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-203008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
-| [Site Reliability Engineer - Platform Infrastructure](https://o11y.jobs/jobs/site-reliability-engineer-platform-infrastructure-elastic-412096?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $230k |
 | [Integration Reliability Engineer, Payment Intelligence](https://o11y.jobs/jobs/integration-reliability-engineer-payment-intelligence-stripe-429801?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Stripe | Toronto |
 | [Research Science Intern (PhD)](https://o11y.jobs/jobs/research-science-intern-phd-datadog-288916?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $110k – $135k |
 | [Senior Software Engineer - Node - Search Inference - Platform](https://o11y.jobs/jobs/senior-software-engineer-node-search-inference-platform-elastic-429139?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-08 · 100 open roles_
 | [Platform Engineer - Database](https://o11y.jobs/jobs/platform-engineer-database-supabase-4d0bf9?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-solarwinds-325005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Bangalore, India |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Site Reliability Engineer (US - Pacific/mountain time)](https://o11y.jobs/jobs/site-reliability-engineer-us-pacific-time-posthog-6a26d4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PostHog | Remote |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

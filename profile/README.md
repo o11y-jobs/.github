@@ -6,12 +6,12 @@ _Last updated: 2026-12-11 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Software Engineer - AI Platform](https://o11y.jobs/jobs/senior-software-engineer-ai-platform-splunk-316051?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | North Sydney, Australia |
 | [Senior Capacity Planning Manager (Global)](https://o11y.jobs/jobs/senior-capacity-planning-manager-global-nscale-891101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | nscale | Houston; Seattle · $130k – $230k |
 | [Customer Incident Response Manager](https://o11y.jobs/jobs/customer-incident-response-manager-elevenlabs-3011fb?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Cloud and Observability Engineer (Remote Role, 6pm - 3am)](https://o11y.jobs/jobs/cloud-and-observability-engineer-remote-role-6pm-3am-coralogix-4d169?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Staff Platform Engineer](https://o11y.jobs/jobs/staff-platform-engineer-twilio-400404?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $175k – $197k |
 | [Senior Platform Engineer](https://o11y.jobs/jobs/senior-platform-engineer-twilio-400397?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $145k – $163k |
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
@@ -33,7 +33,6 @@ _Last updated: 2026-12-11 · 100 open roles_
 | [Software Engineering Manager - Search Relevance - Elasticsearch](https://o11y.jobs/jobs/software-engineering-manager-search-relevance-elasticsearch-elastic-468827?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €56k – €138k |
 | [Senior Data Platform Engineer](https://o11y.jobs/jobs/copy-of-senior-data-platform-engineer-solarwinds-069005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Brno, Czech Republic |
 | [AI Staff Application Security Engineer \| Sweden \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-sweden-remote-grafana-labs-007004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [AI Staff Application Security Engineer \| Germany \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-germany-remote-grafana-labs-000004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €128k – €160k |
 | [AI Staff Application Security Engineer \| Spain \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-spain-remote-grafana-labs-240004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €110k – €137k |
 | [AI Staff Application Security Engineer \| Ireland \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-ireland-remote-grafana-labs-998004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €137k – €172k |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-11 · 100 open roles_
 | [Forward Deployed Engineer - EMEA](https://o11y.jobs/jobs/forward-deploy-engineer-emea-honeycomb-620008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-619007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Staff DevOps Engineer - Platform Engineering (AI Security)](https://o11y.jobs/jobs/staff-devops-engineer-platform-engineering-ai-security-zscaler-629007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $164k – $205k |
+| [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-203008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

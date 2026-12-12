@@ -6,11 +6,11 @@ _Last updated: 2026-12-12 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Technical Program Manager](https://o11y.jobs/jobs/senior-technical-program-manager-bigpanda-zxzzgm?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $162k – $190k |
 | [Software Engineer II – Platform Observability & Analytics](https://o11y.jobs/jobs/software-engineer-ii-platform-observability-analytics-elastic-477764?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Linux Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-linux-platform-engineer-risc-v-tenstorrent-520007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-206008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 | [Customer Architect Observability](https://o11y.jobs/jobs/customer-architect-observability-elastic-313426?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Barcelona, Spain |

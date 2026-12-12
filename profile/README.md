@@ -6,14 +6,13 @@ _Last updated: 2026-12-12 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Technical Program Manager](https://o11y.jobs/jobs/senior-technical-program-manager-bigpanda-zxzzgm?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $162k – $190k |
 | [Software Engineer II – Platform Observability & Analytics](https://o11y.jobs/jobs/software-engineer-ii-platform-observability-analytics-elastic-477764?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
-| [Lead AI/ML Engineer](https://o11y.jobs/jobs/lead-ai-ml-engineer-logicmonitor-464480?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LogicMonitor | San Francisco, CA · $215k – $240k |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Linux Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-linux-platform-engineer-risc-v-tenstorrent-520007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-206008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Customer Architect Observability](https://o11y.jobs/jobs/customer-architect-observability-elastic-313426?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Barcelona, Spain |
 | [Principal Infrastructure Architect, Curriculum (Platform Engineering)](https://o11y.jobs/jobs/principal-infrastructure-architect-curriculum-platform-engineering-elastic-469190?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | France; Germany; Italy; Spain; The Netherlands; United Kingdom · €78k – €148k |
 | [Senior Manager, Customer Architecture](https://o11y.jobs/jobs/senior-manager-customer-architecture-elastic-011779?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $129k – $204k |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-12 · 100 open roles_
 | [Senior Software Engineer - Databases SRE \| UK \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-uk-remote-grafana-labs-937004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · £95k – £113k |
 | [Backend Engineer-  Infrastructure Team](https://o11y.jobs/jobs/backend-engineer-infrastructure-team-logz-io-55b53a?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Logz.io | Remote |
 | [Staff Site Reliability Engineer - AUS](https://o11y.jobs/jobs/staff-site-reliability-engineer-aus-teleport-d83daf?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Teleport | Remote · A$216k – A$294k |
+| [Senior Site Reliability Engineer, Konnect](https://o11y.jobs/jobs/senior-site-reliability-engineer-konnect-kong-a69b88?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Kong | Remote · $130k – $180k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

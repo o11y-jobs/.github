@@ -2,12 +2,13 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-12 · 100 open roles_
+_Last updated: 2026-12-13 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Mobile SDK Engineer](https://o11y.jobs/jobs/senior-mobile-sdk-engineer-coralogix-e0475?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Technical Program Manager](https://o11y.jobs/jobs/senior-technical-program-manager-bigpanda-zxzzgm?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $162k – $190k |
 | [Software Engineer II – Platform Observability & Analytics](https://o11y.jobs/jobs/software-engineer-ii-platform-observability-analytics-elastic-477764?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
@@ -18,7 +19,6 @@ _Last updated: 2026-12-12 · 100 open roles_
 | [Senior Manager, Customer Architecture](https://o11y.jobs/jobs/senior-manager-customer-architecture-elastic-011779?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $129k – $204k |
 | [Senior Software Engineer - Search Engineering - Elasticsearch](https://o11y.jobs/jobs/senior-software-engineer-search-engineering-elasticsearch-elastic-476465?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €56k – €138k |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Senior Mobile SDK Engineer](https://o11y.jobs/jobs/senior-mobile-sdk-engineer-coralogix-e0475?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Staff Data Platform Engineer](https://o11y.jobs/jobs/staff-data-platform-engineer-okta-472498?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Bengaluru |
 | [Director, Software Engineering](https://o11y.jobs/jobs/director-software-engineering-new-relic-979008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Hyderabad, India |
 | [Copy of Senior Data Platform Engineer](https://o11y.jobs/jobs/copy-of-senior-data-platform-engineer-solarwinds-931005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Krakow, Poland |

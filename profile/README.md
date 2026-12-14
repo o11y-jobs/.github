@@ -52,7 +52,6 @@ _Last updated: 2026-12-14 · 100 open roles_
 | [AI Staff Application Security Engineer \| Ireland \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-ireland-remote-grafana-labs-998004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €137k – €172k |
 | [AI Staff Application Security Engineer \| UK \| Remote](https://o11y.jobs/jobs/ai-staff-application-security-engineer-uk-remote-grafana-labs-238004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · £121k – £152k |
 | [General Interest – Future Opportunities](https://o11y.jobs/jobs/general-interest-future-opportunities-cortex-198008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cortex | Remote |
-| [Senior Salesforce Developer, Service Cloud](https://o11y.jobs/jobs/senior-salesforce-developer-service-cloud-new-relic-599008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Staff Site Reliability Engineer](https://o11y.jobs/jobs/staff-site-reliability-engineer-okta-464418?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Washington D.C. · $184k – $253k |
 | [Principal Software Engineer - AI Platform](https://o11y.jobs/jobs/principal-software-engineer-ai-infrastructure-new-relic-399008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA · $207k – $259k |
 | [Sr Site Reliability Engineer](https://o11y.jobs/jobs/sr-site-reliability-engineer-okta-464073?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Washington D.C. · $156k – $215k |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-14 · 100 open roles_
 | [Senior Software Engineer - Databases SRE \| Sweden \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-sweden-remote-grafana-labs-264004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Senior Software Engineer - Databases SRE \| Gemany \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-gemany-remote-grafana-labs-263004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €100k – €120k |
 | [Senior Software Engineer - Databases SRE \| Spain \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-spain-remote-grafana-labs-262004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €85k – €103k |
+| [Senior Software Engineer - Databases SRE \| Ireland \| Remote](https://o11y.jobs/jobs/senior-software-engineer-databases-sre-ireland-remote-grafana-labs-261004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · €107k – €129k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

@@ -6,9 +6,10 @@ _Last updated: 2026-12-16 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing](https://o11y.jobs/jobs/distinguished-engineer-splunk-platform-analytics-search-and-indexing-splunk-032969?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 4 Locations |
 | [Strategy & Planning Manager](https://o11y.jobs/jobs/strategy-planning-manager-splunk-032702?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US · $180k – $324k |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Sr. Site Reliability Engineer, Kubernetes](https://o11y.jobs/jobs/sr-site-reliability-engineer-kubernetes-okta-359941?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $170k – $234k |
 | [Staff Software Developer - AI](https://o11y.jobs/jobs/staff-software-developer-ai-auvik-536002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Auvik | Home-based: Canada · CA$160k – CA$208k |
 | [Staff AI AppSec Engineer](https://o11y.jobs/jobs/staff-ai-appsec-engineer-auvik-519002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Auvik | Home-based: Canada · CA$160k – CA$208k |
@@ -21,7 +22,6 @@ _Last updated: 2026-12-16 · 100 open roles_
 | [Data Center Infrastructure Engineer](https://o11y.jobs/jobs/data-center-infrastructure-engineer-mistral-ai-a97e0e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Mistral AI | Paris |
 | [Principal Software Engineer - Search Infra - Elasticsearch](https://o11y.jobs/jobs/principal-software-engineer-search-infra-elasticsearch-elastic-487295?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €67k – €163k |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Machine Learning Platform Engineer](https://o11y.jobs/jobs/senior-machine-learning-platform-engineer-reddit-486996?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Reddit | Remote · $217k – $303k |
 | [Machine Learning Platform Engineer](https://o11y.jobs/jobs/machine-learning-platform-engineer-reddit-486997?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Reddit | Remote · $186k – $260k |
 | [Program Manager, Capacity Planning](https://o11y.jobs/jobs/program-manager-capacity-planning-together-ai-512007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | San Francisco · $190k – $220k |

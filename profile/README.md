@@ -6,8 +6,13 @@ _Last updated: 2026-12-16 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Software Engineer, AI SRE](https://o11y.jobs/jobs/senior-software-engineer-ai-sre-bigpanda-cdeaqj?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $187k – $220k |
+| [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Observability Architect \| France \| Remote](https://o11y.jobs/jobs/observability-architect-france-remote-grafana-labs-332004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
+| [Low Level Developer](https://o11y.jobs/jobs/low-level-developer-groundcover-84a64?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
+| [Content Marketer](https://o11y.jobs/jobs/content-marketer-signoz-39e2b1?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SigNoz | India |
 | [Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing](https://o11y.jobs/jobs/distinguished-engineer-splunk-platform-analytics-search-and-indexing-splunk-032969?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 4 Locations |
 | [Strategy & Planning Manager](https://o11y.jobs/jobs/strategy-planning-manager-splunk-032702?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US · $180k – $324k |
 | [Sr. Site Reliability Engineer, Kubernetes](https://o11y.jobs/jobs/sr-site-reliability-engineer-kubernetes-okta-359941?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $170k – $234k |
@@ -46,7 +51,6 @@ _Last updated: 2026-12-16 · 100 open roles_
 | [Senior Capacity Planning Manager (Global)](https://o11y.jobs/jobs/senior-capacity-planning-manager-global-nscale-891101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | nscale | Houston; Seattle · $130k – $230k |
 | [Customer Incident Response Manager](https://o11y.jobs/jobs/customer-incident-response-manager-elevenlabs-3011fb?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
-| [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-fastly-471893?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Remote |
 | [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €35k – €50k |
@@ -95,17 +99,13 @@ _Last updated: 2026-12-16 · 100 open roles_
 | [Software Engineer, Observability - Logging (Japan, Singapore)](https://o11y.jobs/jobs/software-engineer-observability-logging-japan-singapore-supabase-a60723?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Supabase | Remote |
 | [Senior Full Stack Engineer - Observability](https://o11y.jobs/jobs/senior-full-stack-engineer-observability-elastic-446448?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece · €61k – €97k |
 | [Head of Fraud Investigations and Monitoring](https://o11y.jobs/jobs/head-of-fraud-investigations-and-monitoring-gocardless-441432?utm_source=github&utm_medium=repo&utm_campaign=jobs) | GoCardless | Riga, Latvia · €50k – €76k |
-| [Full Stack Engineer II - Observability](https://o11y.jobs/jobs/full-stack-engineer-ii-observability-elastic-446124?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
+| [Software Engineer II - AI Observability](https://o11y.jobs/jobs/full-stack-engineer-ii-observability-elastic-446124?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
 | [Software Engineer II (Go) - Observability - Integrations](https://o11y.jobs/jobs/software-engineer-ii-go-observability-integrations-elastic-446116?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Portugal · €47k – €74k |
 | [Sr Staff Site Reliability Engineer (Production Engineer)- Federal](https://o11y.jobs/jobs/sr-staff-site-reliability-engineer-production-engineer-federal-zscaler-470007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $164k – $205k |
 | [Senior Engineering Manager - Platform Infrastructure](https://o11y.jobs/jobs/senior-engineering-manager-platform-infrastructure-elastic-441086?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Israel; Poland; Portugal; Spain; United Kingdom · €82k – €158k |
 | [Staff Software Engineer - Incident Management Pillar](https://o11y.jobs/jobs/staff-software-engineer-incident-management-pillar-pagerduty-055004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Lisbon |
 | [Senior Software Engineer - Incident Communications & Status Page Team](https://o11y.jobs/jobs/senior-software-engineer-incident-communications-status-page-team-pagerduty-056004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Lisbon |
 | [Sales Engineering Manager, Central (Strategic)](https://o11y.jobs/jobs/sales-engineering-manager-central-strategic-cribl-151004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cribl | Remote · $165k – $195k |
-| [Senior Customer Architect](https://o11y.jobs/jobs/senior-customer-architect-elastic-405523?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Barcelona, Spain |
-| [Corporate Security Engineer](https://o11y.jobs/jobs/corporate-security-engineer-incident-io-ca03ae?utm_source=github&utm_medium=repo&utm_campaign=jobs) | incident.io | Remote · £100k – £150k |
-| [Software Engineering Manager, AI Observability & Evals Platform (SF)](https://o11y.jobs/jobs/software-engineering-manager-ai-observability-evals-platform-sf-langchain-018e1c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | San Francisco, CA · $220k – $260k |
-| [Software Engineer 3, Database Integration and Observability](https://o11y.jobs/jobs/software-engineer-3-database-integration-and-observability-mongodb-371679?utm_source=github&utm_medium=repo&utm_campaign=jobs) | MongoDB | Hybrid |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

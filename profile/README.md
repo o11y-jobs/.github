@@ -6,6 +6,9 @@ _Last updated: 2026-12-18 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · $280k – $415k |
+| [Lead, Platform Engineer](https://o11y.jobs/jobs/lead-platform-engineer-modal-b42fc0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Modal | New York · $300k – $350k |
 | [Software Engineer -- Splunk Platform Authorization](https://o11y.jobs/jobs/software-engineer-splunk-platform-authorization-splunk-034064?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 42 Locations |
 | [Senior Network Reliability Engineer - Physical](https://o11y.jobs/jobs/senior-network-reliability-engineer-physical-roblox-440680?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $201k – $248k |
 | [System Engineer II](https://o11y.jobs/jobs/system-engineer-ii-pagerduty-916004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Lisbon |
@@ -14,7 +17,6 @@ _Last updated: 2026-12-18 · 100 open roles_
 | [Senior Observability Architect \| UK \| Remote](https://o11y.jobs/jobs/senior-observability-architect-uk-remote-grafana-labs-285004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Senior Observability Architect \| Germany \| Remote](https://o11y.jobs/jobs/senior-observability-architect-germany-remote-grafana-labs-260004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Software Architect](https://o11y.jobs/jobs/software-architect-groundcover-7e172?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior DevOps Engineer](https://o11y.jobs/jobs/senior-devops-engineer-graphcore-104002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Graphcore | Gdańsk, Pomeranian Voivodeship, Poland |
 | [Manager I, Engineering - Error Tracking](https://o11y.jobs/jobs/manager-i-engineering-error-tracking-datadog-497765?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote |
@@ -104,8 +106,6 @@ _Last updated: 2026-12-18 · 100 open roles_
 | [Cloud Security Infrastructure Engineer](https://o11y.jobs/jobs/cloud-security-infrastructure-engineer-torq-577004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | United States |
 | [Senior Fullstack Software Engineer, AI Observability & Evals Platform](https://o11y.jobs/jobs/senior-fullstack-software-engineer-ai-observability-evals-platform-ny-langchain-0e22b4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $175k – $240k |
 | [Senior DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
-| [Senior/Principal AI Platform Engineer, Foundation AI](https://o11y.jobs/jobs/senior-principal-ai-platform-engineer-foundation-ai-roblox-407613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $301k – $352k |
-| [UI Engineer](https://o11y.jobs/jobs/ui-engineer-forward-networks-929003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $180k – $200k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

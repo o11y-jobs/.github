@@ -6,13 +6,17 @@ _Last updated: 2026-12-18 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Software Engineer -- Splunk Platform Authorization](https://o11y.jobs/jobs/software-engineer-splunk-platform-authorization-splunk-034064?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 42 Locations |
+| [Senior Network Reliability Engineer - Physical](https://o11y.jobs/jobs/senior-network-reliability-engineer-physical-roblox-440680?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $201k – $248k |
+| [System Engineer II](https://o11y.jobs/jobs/system-engineer-ii-pagerduty-916004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | PagerDuty | Lisbon |
+| [Staff Network Engineer](https://o11y.jobs/jobs/staff-network-engineer-solarwinds-660005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Austin, Texas |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior Observability Architect \| UK \| Remote](https://o11y.jobs/jobs/senior-observability-architect-uk-remote-grafana-labs-285004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Senior Observability Architect \| Germany \| Remote](https://o11y.jobs/jobs/senior-observability-architect-germany-remote-grafana-labs-260004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Software Architect](https://o11y.jobs/jobs/software-architect-groundcover-7e172?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior DevOps Engineer](https://o11y.jobs/jobs/senior-devops-engineer-graphcore-104002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Graphcore | Gdańsk, Pomeranian Voivodeship, Poland |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Manager I, Engineering - Error Tracking](https://o11y.jobs/jobs/manager-i-engineering-error-tracking-datadog-497765?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Remote |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Sr. Staff Site Reliability Engineer (SRE / Dev-Python)](https://o11y.jobs/jobs/sr-staff-site-reliability-engineer-sre-dev-python-zscaler-468007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
@@ -70,11 +74,10 @@ _Last updated: 2026-12-18 · 100 open roles_
 | [Senior Software Engineer - Search Engineering - Elasticsearch](https://o11y.jobs/jobs/senior-software-engineer-search-engineering-elasticsearch-elastic-476465?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €56k – €138k |
 | [Staff Data Platform Engineer](https://o11y.jobs/jobs/staff-data-platform-engineer-okta-472498?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Bengaluru |
 | [Senior Software Engineer - AI Platform](https://o11y.jobs/jobs/senior-software-engineer-ai-platform-splunk-316051?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | North Sydney, Australia |
-| [Senior Capacity Planning Manager (Global)](https://o11y.jobs/jobs/senior-capacity-planning-manager-global-nscale-891101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | nscale | Houston; Seattle · $130k – $230k |
 | [Customer Incident Response Manager](https://o11y.jobs/jobs/customer-incident-response-manager-elevenlabs-3011fb?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-fastly-471893?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Remote |
-| [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €41k – €58k |
+| [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €35k – €50k |
 | [Senior IT Client Platform Engineer](https://o11y.jobs/jobs/senior-it-client-platform-engineer-lambda-7ca6f3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Lambda | Remote · $206k – $275k |
 | [Site Reliability Engineer - Client Platform](https://o11y.jobs/jobs/site-reliability-engineer-coinbase-460910?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coinbase | Remote |
@@ -103,9 +106,6 @@ _Last updated: 2026-12-18 · 100 open roles_
 | [Senior DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
 | [Senior/Principal AI Platform Engineer, Foundation AI](https://o11y.jobs/jobs/senior-principal-ai-platform-engineer-foundation-ai-roblox-407613?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $301k – $352k |
 | [UI Engineer](https://o11y.jobs/jobs/ui-engineer-forward-networks-929003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $180k – $200k |
-| [Engineering Manager II, Observability](https://o11y.jobs/jobs/engineering-manager-ii-observability-pinterest-399949?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Pinterest | Remote |
-| [Senior Infrastructure Engineer, Intelligent Platforms (all genders)](https://o11y.jobs/jobs/senior-infrastructure-engineer-intelligent-platforms-all-genders-hellofresh-437361?utm_source=github&utm_medium=repo&utm_campaign=jobs) | HelloFresh | Bleiswijk, South Holland, Netherlands |
-| [Senior Software Engineer - Platform InfraSec \| Canada \| Remote](https://o11y.jobs/jobs/senior-software-engineer-platform-infrasec-canada-remote-grafana-labs-744004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote · CA$170k – CA$212k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

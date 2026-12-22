@@ -2,16 +2,19 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-21 · 100 open roles_
+_Last updated: 2026-12-22 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Transaction Monitoring Specialist I](https://o11y.jobs/jobs/transaction-monitoring-specialist-i-gocardless-485038?utm_source=github&utm_medium=repo&utm_campaign=jobs) | GoCardless | Riga, Latvia |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Systems Reliability Engineer (SRE), Edge](https://o11y.jobs/jobs/systems-reliability-engineer-sre-edge-cloudflare-494821?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cloudflare | Hybrid · $150k – $240k |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Product Engineer (Full Stack)](https://o11y.jobs/jobs/senior-product-engineer-full-stack-dash0-622c39?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Dash0 | Remote |
+| [Software Engineer, Backend](https://o11y.jobs/jobs/software-engineer-backend-fullstory-583c8f?utm_source=github&utm_medium=repo&utm_campaign=jobs) | FullStory | Remote |
+| [Transaction Monitoring Specialist I](https://o11y.jobs/jobs/transaction-monitoring-specialist-i-gocardless-485038?utm_source=github&utm_medium=repo&utm_campaign=jobs) | GoCardless | Riga, Latvia |
 | [Field CTO & Strategic Advisor, Splunk](https://o11y.jobs/jobs/field-cto-strategic-advisor-splunk-splunk-313011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Madrid, Spain |
 | [Senior Software Engineer, Service Infrastructure — Compute & Observability](https://o11y.jobs/jobs/senior-software-engineer-service-infrastructure-compute-observability-block-919008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Block | New York, NY, United States of America |
 | [UI Engineer Intern](https://o11y.jobs/jobs/ui-engineer-intern-forward-networks-749003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara |
@@ -21,7 +24,7 @@ _Last updated: 2026-12-21 · 100 open roles_
 | [Site Reliability Engineer - GPU Cluster Qualification & Performance](https://o11y.jobs/jobs/site-reliability-engineer-gpu-cluster-qualification-performance-nebius-571101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Nebius | Remote |
 | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://o11y.jobs/jobs/full-stack-engineer-backend-leaning-platform-engineering-elevenlabs-76c5e0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Manager I, Engineering – Runtime Security Sensor](https://o11y.jobs/jobs/manager-i-engineering-runtime-security-sensor-datadog-500618?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
-| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · $280k – $415k |
+| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · CA$280k – CA$415k |
 | [Lead, Platform Engineer](https://o11y.jobs/jobs/lead-platform-engineer-modal-b42fc0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Modal | New York · $300k – $350k |
 | [Senior Network Reliability Engineer - Cloud Networking](https://o11y.jobs/jobs/senior-network-reliability-engineer-physical-roblox-440680?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $201k – $248k |
 | [Senior Security Engineer - Incident Response](https://o11y.jobs/jobs/senior-security-engineer-incident-response-fastly-486174?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Denver, CO; New York City, NY; San Francisco, CA · $181k – $217k |
@@ -103,9 +106,6 @@ _Last updated: 2026-12-21 · 100 open roles_
 | [Sr Site Reliability Engineer](https://o11y.jobs/jobs/sr-site-reliability-engineer-okta-464073?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | Washington D.C. · $156k – $215k |
 | [Customer Reliability Engineer - Infrastructure - Ireland](https://o11y.jobs/jobs/customer-reliability-engineer-infrastructure-ireland-astronomer-c245f6?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Astronomer | Remote |
 | [Staff Software Engineer - SRE](https://o11y.jobs/jobs/staff-software-engineer-sre-datadog-462830?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
-| [Cloud Security Infrastructure Engineer](https://o11y.jobs/jobs/cloud-security-infrastructure-engineer-torq-577004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | United States |
-| [Senior Fullstack Software Engineer, AI Observability & Evals Platform](https://o11y.jobs/jobs/senior-fullstack-software-engineer-ai-observability-evals-platform-ny-langchain-0e22b4?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $175k – $240k |
-| [Senior DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-sambanova-735004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SambaNova | Austin, Texas, United States; San Jose, California, United States · $150k – $220k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

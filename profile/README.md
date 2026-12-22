@@ -7,18 +7,19 @@ _Last updated: 2026-12-22 · 100 open roles_
 | Role | Company | Details |
 | --- | --- | --- |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Director, Site Reliability Engineering](https://o11y.jobs/jobs/director-site-reliability-engineering-mongodb-431398?utm_source=github&utm_medium=repo&utm_campaign=jobs) | MongoDB | New York · $223k – $391k |
+| [Senior Software Engineer, Content Experience - (Python, React) - Splunk](https://o11y.jobs/jobs/senior-software-engineer-content-experience-python-react-splunk-splunk-034066?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Remote |
 | [Site Reliability Engineer I (Intern) - United States](https://o11y.jobs/jobs/site-reliability-engineer-i-intern-united-states-splunk-029867?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Software Engineer Intern (Backend)](https://o11y.jobs/jobs/software-engineer-intern-backend-splunk-034845?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
 | [Software Engineer Intern (Frontend)](https://o11y.jobs/jobs/software-engineer-intern-frontend-splunk-034846?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
-| [Staff Site Reliability Engineer (Remote)](https://o11y.jobs/jobs/staff-site-reliability-engineer-remote-splunk-034196?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 7 Locations |
+| [Staff Site Reliability Engineer (Remote)](https://o11y.jobs/jobs/staff-site-reliability-engineer-remote-splunk-034196?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Remote · $152k – $308k |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)](https://o11y.jobs/jobs/senior-backend-software-engineer-ai-observability-evals-platform-nyc-langchain-b6d0f5?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $180k – $240k |
 | [Senior AI Platform Engineer, RevTech Engineering](https://o11y.jobs/jobs/senior-ai-platform-engineer-revtech-engineering-elastic-486320?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Senior Network Automation & Observability Engineer II](https://o11y.jobs/jobs/senior-network-automation-observability-engineer-ii-coreweave-823006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Dallas, TX · $165k – $220k |
 | [DevOps Engineer (Observability)](https://o11y.jobs/jobs/devops-engineer-observability-twilio-507111?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Systems Reliability Engineer (SRE), Edge](https://o11y.jobs/jobs/systems-reliability-engineer-sre-edge-cloudflare-494821?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cloudflare | Hybrid · $150k – $240k |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Product Engineer (Full Stack)](https://o11y.jobs/jobs/senior-product-engineer-full-stack-dash0-622c39?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Dash0 | Remote |
@@ -71,6 +72,7 @@ _Last updated: 2026-12-22 · 100 open roles_
 | [Sr. Site Reliability Engineer-Federal, Security Clearance](https://o11y.jobs/jobs/sr-site-reliability-engineer-federal-security-clearance-zscaler-396007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $116k – $165k |
 | [Data Center Infrastructure Engineer](https://o11y.jobs/jobs/data-center-infrastructure-engineer-mistral-ai-a97e0e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Mistral AI | Paris |
 | [Principal Software Engineer - Search Infra - Elasticsearch](https://o11y.jobs/jobs/principal-software-engineer-search-infra-elasticsearch-elastic-487295?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €67k – €163k |
+| [Senior Infrastructure Engineer](https://o11y.jobs/jobs/senior-infrastructure-engineer-sysdig-4d48a5?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Remote |
 | [Senior Machine Learning Platform Engineer](https://o11y.jobs/jobs/senior-machine-learning-platform-engineer-reddit-486996?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Reddit | Remote · $217k – $303k |
 | [Machine Learning Platform Engineer](https://o11y.jobs/jobs/machine-learning-platform-engineer-reddit-486997?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Reddit | Remote · $186k – $260k |
 | [Program Manager, Capacity Planning](https://o11y.jobs/jobs/program-manager-capacity-planning-together-ai-512007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | San Francisco · $190k – $220k |
@@ -95,7 +97,7 @@ _Last updated: 2026-12-22 · 100 open roles_
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-fastly-471893?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Remote |
 | [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €41k – €58k |
-| [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
+| [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €35k – €50k |
 | [Senior IT Client Platform Engineer](https://o11y.jobs/jobs/senior-it-client-platform-engineer-lambda-7ca6f3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Lambda | Remote · $206k – $275k |
 | [Site Reliability Engineer - Client Platform](https://o11y.jobs/jobs/site-reliability-engineer-coinbase-460910?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coinbase | Remote |
 | [Cloud Infrastructure Engineer](https://o11y.jobs/jobs/senior-cloud-infrastructure-engineer-coreweave-795006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, CA · $139k – $185k |
@@ -104,8 +106,6 @@ _Last updated: 2026-12-22 · 100 open roles_
 | [Productivity Engineering Intern](https://o11y.jobs/jobs/productivity-engineering-intern-forward-networks-737003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara |
 | [Software Engineer Intern, Java – Apps Team](https://o11y.jobs/jobs/software-engineer-intern-java-apps-team-forward-networks-746003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara |
 | [AI Engineering Intern](https://o11y.jobs/jobs/ai-engineering-intern-forward-networks-732003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara |
-| [Software Engineering Manager - Search Relevance - Elasticsearch](https://o11y.jobs/jobs/software-engineering-manager-search-relevance-elasticsearch-elastic-468827?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €56k – €138k |
-| [Fullstack Sr. Software Engineer (Runtime Detection and Response)](https://o11y.jobs/jobs/fullstack-sr-software-engineer-runtime-detection-and-response-sysdig-56cce3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Hybrid |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

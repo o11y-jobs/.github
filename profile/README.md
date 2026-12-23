@@ -6,15 +6,15 @@ _Last updated: 2026-12-23 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Technical Incident Manager, Safeguards](https://o11y.jobs/jobs/technical-incident-manager-safeguards-anthropic-005008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Anthropic | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Sr. Staff Certification Platform Engineer](https://o11y.jobs/jobs/sr-staff-certification-platform-engineer-databricks-166002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Databricks | United States · $129k – $199k |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
-| [Director, Site Reliability Engineering](https://o11y.jobs/jobs/director-site-reliability-engineering-mongodb-431398?utm_source=github&utm_medium=repo&utm_campaign=jobs) | MongoDB | New York · $223k – $391k |
 | [Senior Software Engineer (Go/C++), Security Foundations Engineering - Splunk](https://o11y.jobs/jobs/senior-software-engineer-go-c-security-foundations-engineering-splunk-splunk-035143?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
 | [Software Engineer](https://o11y.jobs/jobs/software-engineer-splunk-031196?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | RTP, North Carolina, US |
 | [Senior Software Engineer, Content Experience - (Python, React) - Splunk](https://o11y.jobs/jobs/senior-software-engineer-content-experience-python-react-splunk-splunk-034066?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)](https://o11y.jobs/jobs/senior-backend-software-engineer-ai-observability-evals-platform-nyc-langchain-b6d0f5?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $180k – $240k |
 | [Senior AI Platform Engineer, RevTech Engineering](https://o11y.jobs/jobs/senior-ai-platform-engineer-revtech-engineering-elastic-486320?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Senior Network Automation & Observability Engineer II](https://o11y.jobs/jobs/senior-network-automation-observability-engineer-ii-coreweave-823006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Dallas, TX · $165k – $220k |

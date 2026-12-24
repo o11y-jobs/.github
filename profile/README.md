@@ -6,24 +6,24 @@ _Last updated: 2026-12-24 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
+| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |
 | [Senior Infrastructure Engineer](https://o11y.jobs/jobs/senior-infrastructure-engineer-thought-machine-1f6c0e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Thought Machine | Remote · €75k – €100k |
-| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-coralogix-0ec68?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior Mobile SDK Engineer](https://o11y.jobs/jobs/senior-mobile-sdk-engineer-coralogix-e0475?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [User Experience Intern](https://o11y.jobs/jobs/user-experience-intern-solarwinds-790005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Brno, Czech Republic |
 | [Senior Staff Security Engineer](https://o11y.jobs/jobs/senior-staff-security-engineer-sysdig-ab3587?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Remote |
 | [Senior Software Engineer with AI](https://o11y.jobs/jobs/senior-software-engineer-with-ai-solarwinds-912005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Krakow, Poland |
-| [Senior Site Reliability Engineer – Kubernetes, AWS, Kafka & Cassandra from 7+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-kafka-cassandra-from-7-years-splunk-034300?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
+| [Senior Site Reliability Engineer – Kubernetes, AWS, Kafka & Cassandra from 7+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-kafka-cassandra-from-7-years-splunk-034300?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-python-go-aws-cloud-infrastructure-observabilit-splunk-034303?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years](https://o11y.jobs/jobs/site-reliability-engineer-observability-aws-gcp-kubernetes-python-golang-from-5--splunk-034337?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Technical Leader – SRE & Cloud Infrastructure \| Kubernetes, AWS/GCP, Python from 10+ Years](https://o11y.jobs/jobs/technical-leader-sre-cloud-infrastructure-kubernetes-aws-gcp-python-from-10-year-splunk-034200?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
 | [Software Engineering Technical Leader](https://o11y.jobs/jobs/software-engineering-technical-leader-splunk-299991?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Milpitas, California, US · $166k – $308k |
 | [Technical Incident Manager, Safeguards](https://o11y.jobs/jobs/technical-incident-manager-safeguards-anthropic-005008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Anthropic | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Sr. Staff Certification Platform Engineer](https://o11y.jobs/jobs/sr-staff-certification-platform-engineer-databricks-166002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Databricks | United States · $129k – $199k |
 | [Senior Software Engineer (Go/C++), Security Foundations Engineering - Splunk](https://o11y.jobs/jobs/senior-software-engineer-go-c-security-foundations-engineering-splunk-splunk-035143?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
 | [Senior Software Engineer, Content Experience - (Python, React) - Splunk](https://o11y.jobs/jobs/senior-software-engineer-content-experience-python-react-splunk-splunk-034066?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Remote |
@@ -41,7 +41,7 @@ _Last updated: 2026-12-24 · 100 open roles_
 | [Senior Product Engineer (Full Stack)](https://o11y.jobs/jobs/senior-product-engineer-full-stack-dash0-622c39?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Dash0 | Remote |
 | [Software Engineer, Backend](https://o11y.jobs/jobs/software-engineer-backend-fullstory-583c8f?utm_source=github&utm_medium=repo&utm_campaign=jobs) | FullStory | Remote |
 | [Transaction Monitoring Specialist I](https://o11y.jobs/jobs/transaction-monitoring-specialist-i-gocardless-485038?utm_source=github&utm_medium=repo&utm_campaign=jobs) | GoCardless | Riga, Latvia |
-| [Field CTO & Strategic Advisor, Splunk](https://o11y.jobs/jobs/field-cto-strategic-advisor-splunk-splunk-313011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Madrid, Spain |
+| [Field CTO & Strategic Advisor, Splunk](https://o11y.jobs/jobs/field-cto-strategic-advisor-splunk-splunk-313011?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 4 Locations |
 | [Senior Software Engineer, Service Infrastructure — Compute & Observability](https://o11y.jobs/jobs/senior-software-engineer-service-infrastructure-compute-observability-block-919008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Block | New York, NY, United States of America |
 | [UI Engineer Intern](https://o11y.jobs/jobs/ui-engineer-intern-forward-networks-749003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara |
 | [Staff Software Engineer - Infrastructure Experiences](https://o11y.jobs/jobs/staff-software-engineer-infrastructure-experiences-datadog-501791?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $252k – $315k |
@@ -50,7 +50,7 @@ _Last updated: 2026-12-24 · 100 open roles_
 | [Site Reliability Engineer - GPU Cluster Qualification & Performance](https://o11y.jobs/jobs/site-reliability-engineer-gpu-cluster-qualification-performance-nebius-571101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Nebius | Remote |
 | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://o11y.jobs/jobs/full-stack-engineer-backend-leaning-platform-engineering-elevenlabs-76c5e0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Manager I, Engineering – Runtime Security Sensor](https://o11y.jobs/jobs/manager-i-engineering-runtime-security-sensor-datadog-500618?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
-| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · CA$280k – CA$415k |
+| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · $280k – $415k |
 | [Lead, Platform Engineer](https://o11y.jobs/jobs/lead-platform-engineer-modal-b42fc0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Modal | New York · $300k – $350k |
 | [Senior Network Reliability Engineer - Cloud Networking](https://o11y.jobs/jobs/senior-network-reliability-engineer-physical-roblox-440680?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $201k – $248k |
 | [Senior Security Engineer - Incident Response](https://o11y.jobs/jobs/senior-security-engineer-incident-response-fastly-486174?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Denver, CO; New York City, NY; San Francisco, CA · $181k – $217k |
@@ -76,6 +76,7 @@ _Last updated: 2026-12-24 · 100 open roles_
 | [Observability Architect \| France \| Remote](https://o11y.jobs/jobs/observability-architect-france-remote-grafana-labs-332004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
 | [Low Level Developer](https://o11y.jobs/jobs/low-level-developer-groundcover-84a64?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Content Marketer](https://o11y.jobs/jobs/content-marketer-signoz-39e2b1?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SigNoz | India |
+| [Distinguished Engineer, Splunk Platform: Analytics, Search and Indexing](https://o11y.jobs/jobs/distinguished-engineer-splunk-platform-analytics-search-and-indexing-splunk-032969?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | San Jose, California, US · $286k – $468k |
 | [Sr. Site Reliability Engineer, Kubernetes](https://o11y.jobs/jobs/sr-site-reliability-engineer-kubernetes-okta-359941?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $170k – $234k |
 | [Staff Software Developer - AI](https://o11y.jobs/jobs/staff-software-developer-ai-auvik-536002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Auvik | Home-based: Canada · CA$160k – CA$208k |
 | [Staff AI AppSec Engineer](https://o11y.jobs/jobs/staff-ai-appsec-engineer-auvik-519002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Auvik | Home-based: Canada · CA$160k – CA$208k |
@@ -90,7 +91,7 @@ _Last updated: 2026-12-24 · 100 open roles_
 | [Machine Learning Platform Engineer](https://o11y.jobs/jobs/machine-learning-platform-engineer-reddit-486997?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Reddit | Remote · $186k – $260k |
 | [Program Manager, Capacity Planning](https://o11y.jobs/jobs/program-manager-capacity-planning-together-ai-512007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | San Francisco · $190k – $220k |
 | [Software Engineer - Backend](https://o11y.jobs/jobs/software-engineer-backend-logicmonitor-411076?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LogicMonitor | Bangalore, India |
-| [Consulting Engineering Technical Leader — Splunk Security (m/f/d)](https://o11y.jobs/jobs/splunk-professional-services-consultant-security-splunk-027453?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Munich, Germany |
+| [Consulting Engineering Technical Leader — Splunk Security (m/f/d)](https://o11y.jobs/jobs/splunk-professional-services-consultant-security-splunk-027453?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 15 Locations |
 | [Productivity Engineer](https://o11y.jobs/jobs/productivity-engineer-forward-networks-839003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $100k – $165k |
 | [Senior Security Engineer, Security Incident Response Team (SIRT)](https://o11y.jobs/jobs/senior-security-engineer-security-incident-response-team-sirt-datadog-485523?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Full-Stack Engineer (Mid-Level): Product Application Team](https://o11y.jobs/jobs/full-stack-engineer-mid-level-product-application-team-logz-io-c7b7b0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Logz.io | Remote |
@@ -105,7 +106,6 @@ _Last updated: 2026-12-24 · 100 open roles_
 | [Senior Software Engineer - AI Platform](https://o11y.jobs/jobs/senior-software-engineer-ai-platform-splunk-316051?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | North Sydney, Australia |
 | [Customer Incident Response Manager](https://o11y.jobs/jobs/customer-incident-response-manager-elevenlabs-3011fb?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Staff Platform Engineer - Agentic Engineering](https://o11y.jobs/jobs/staff-platform-engineer-twilio-400404?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $175k – $197k |
-| [Senior Platform Engineer - Agentic Engineering](https://o11y.jobs/jobs/senior-platform-engineer-twilio-400397?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $145k – $163k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

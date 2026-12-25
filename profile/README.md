@@ -6,9 +6,9 @@ _Last updated: 2026-12-25 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
@@ -50,7 +50,7 @@ _Last updated: 2026-12-25 · 100 open roles_
 | [Site Reliability Engineer - GPU Cluster Qualification & Performance](https://o11y.jobs/jobs/site-reliability-engineer-gpu-cluster-qualification-performance-nebius-571101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Nebius | Remote |
 | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](https://o11y.jobs/jobs/full-stack-engineer-backend-leaning-platform-engineering-elevenlabs-76c5e0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Manager I, Engineering – Runtime Security Sensor](https://o11y.jobs/jobs/manager-i-engineering-runtime-security-sensor-datadog-500618?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | Paris, France |
-| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · $280k – $415k |
+| [Software Engineer, Product Infrastructure — Reliability & Observability](https://o11y.jobs/jobs/software-engineer-product-infrastructure-reliability-observability-cohere-ae841c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cohere | Remote · CA$280k – CA$415k |
 | [Lead, Platform Engineer](https://o11y.jobs/jobs/lead-platform-engineer-modal-b42fc0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Modal | New York · $300k – $350k |
 | [Senior Network Reliability Engineer - Cloud Networking](https://o11y.jobs/jobs/senior-network-reliability-engineer-physical-roblox-440680?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Roblox | San Mateo, CA, United States · $201k – $248k |
 | [Senior Security Engineer - Incident Response](https://o11y.jobs/jobs/senior-security-engineer-incident-response-fastly-486174?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Denver, CO; New York City, NY; San Francisco, CA · $181k – $217k |

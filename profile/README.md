@@ -6,11 +6,11 @@ _Last updated: 2026-12-26 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |

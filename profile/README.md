@@ -2,15 +2,15 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-25 · 100 open roles_
+_Last updated: 2026-12-26 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
+| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
-| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |
@@ -19,9 +19,9 @@ _Last updated: 2026-12-25 · 100 open roles_
 | [User Experience Intern](https://o11y.jobs/jobs/user-experience-intern-solarwinds-790005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Brno, Czech Republic |
 | [Senior Staff Security Engineer](https://o11y.jobs/jobs/senior-staff-security-engineer-sysdig-ab3587?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Remote |
 | [Senior Software Engineer with AI](https://o11y.jobs/jobs/senior-software-engineer-with-ai-solarwinds-912005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Krakow, Poland |
-| [Senior Site Reliability Engineer – Kubernetes, AWS, Kafka & Cassandra from 7+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-kafka-cassandra-from-7-years-splunk-034300?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
-| [Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-python-go-aws-cloud-infrastructure-observabilit-splunk-034303?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
-| [Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years](https://o11y.jobs/jobs/site-reliability-engineer-observability-aws-gcp-kubernetes-python-golang-from-5--splunk-034337?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
+| [Senior Site Reliability Engineer – Kubernetes, AWS, Kafka & Cassandra from 7+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-kafka-cassandra-from-7-years-splunk-034300?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
+| [Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-python-go-aws-cloud-infrastructure-observabilit-splunk-034303?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
+| [Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years](https://o11y.jobs/jobs/site-reliability-engineer-observability-aws-gcp-kubernetes-python-golang-from-5--splunk-034337?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Technical Leader – SRE & Cloud Infrastructure \| Kubernetes, AWS/GCP, Python from 10+ Years](https://o11y.jobs/jobs/technical-leader-sre-cloud-infrastructure-kubernetes-aws-gcp-python-from-10-year-splunk-034200?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Software Engineering Technical Leader](https://o11y.jobs/jobs/software-engineering-technical-leader-splunk-299991?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Milpitas, California, US · $166k – $308k |
 | [Technical Incident Manager, Safeguards](https://o11y.jobs/jobs/technical-incident-manager-safeguards-anthropic-005008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Anthropic | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
@@ -101,7 +101,7 @@ _Last updated: 2026-12-25 · 100 open roles_
 | [Senior Platform Engineer - Agentic Engineering](https://o11y.jobs/jobs/senior-platform-engineer-twilio-400397?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $145k – $163k |
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-fastly-471893?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Remote |
-| [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia · €41k – €58k |
+| [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Senior IT Client Platform Engineer](https://o11y.jobs/jobs/senior-it-client-platform-engineer-lambda-7ca6f3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Lambda | Remote · $206k – $275k |
 | [Site Reliability Engineer - Client Platform](https://o11y.jobs/jobs/site-reliability-engineer-coinbase-460910?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coinbase | Remote |

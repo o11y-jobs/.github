@@ -2,21 +2,20 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-27 · 100 open roles_
+_Last updated: 2026-12-28 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [Customer Care Engineer](https://o11y.jobs/jobs/customer-care-engineer-forward-networks-736003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | UK/Ireland |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |
 | [Senior Infrastructure Engineer](https://o11y.jobs/jobs/senior-infrastructure-engineer-thought-machine-1f6c0e?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Thought Machine | Remote · €75k – €100k |
-| [Senior Mobile SDK Engineer](https://o11y.jobs/jobs/senior-mobile-sdk-engineer-coralogix-e0475?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [User Experience Intern](https://o11y.jobs/jobs/user-experience-intern-solarwinds-790005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Brno, Czech Republic |
 | [Senior Staff Security Engineer](https://o11y.jobs/jobs/senior-staff-security-engineer-sysdig-ab3587?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Remote |
 | [Senior Software Engineer with AI](https://o11y.jobs/jobs/senior-software-engineer-with-ai-solarwinds-912005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Krakow, Poland |
@@ -106,6 +105,7 @@ _Last updated: 2026-12-27 · 100 open roles_
 | [Senior Software Engineer - AI Platform](https://o11y.jobs/jobs/senior-software-engineer-ai-platform-splunk-316051?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | North Sydney, Australia |
 | [Customer Incident Response Manager](https://o11y.jobs/jobs/customer-incident-response-manager-elevenlabs-3011fb?utm_source=github&utm_medium=repo&utm_campaign=jobs) | ElevenLabs | Remote |
 | [Staff Platform Engineer - Agentic Engineering](https://o11y.jobs/jobs/staff-platform-engineer-twilio-400404?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $175k – $197k |
+| [Senior Platform Engineer - Agentic Engineering](https://o11y.jobs/jobs/senior-platform-engineer-twilio-400397?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote · $145k – $163k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

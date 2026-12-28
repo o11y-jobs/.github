@@ -7,12 +7,12 @@ _Last updated: 2026-12-28 · 100 open roles_
 | Role | Company | Details |
 | --- | --- | --- |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [Senior Software Engineer - Networking](https://o11y.jobs/jobs/senior-software-engineer-networking-new-relic-835008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
-| [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Senior Software Engineer - Networking](https://o11y.jobs/jobs/senior-software-engineer-networking-new-relic-835008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [Customer Care Engineer](https://o11y.jobs/jobs/customer-care-engineer-forward-networks-736003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | UK/Ireland |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |
@@ -33,7 +33,7 @@ _Last updated: 2026-12-28 · 100 open roles_
 | [Software Engineer Intern (Frontend)](https://o11y.jobs/jobs/software-engineer-intern-frontend-splunk-034846?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
 | [Staff Site Reliability Engineer (Remote)](https://o11y.jobs/jobs/staff-site-reliability-engineer-remote-splunk-034196?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Remote · $152k – $308k |
 | [Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)](https://o11y.jobs/jobs/senior-backend-software-engineer-ai-observability-evals-platform-nyc-langchain-b6d0f5?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LangChain | New York, NY · $180k – $240k |
-| [Senior AI Platform Engineer, RevTech Engineering](https://o11y.jobs/jobs/senior-ai-platform-engineer-revtech-engineering-elastic-486320?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
+| [Senior Platform Engineer, RevTech Engineering](https://o11y.jobs/jobs/senior-ai-platform-engineer-revtech-engineering-elastic-486320?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $133k – $253k |
 | [Senior Network Automation & Observability Engineer II](https://o11y.jobs/jobs/senior-network-automation-observability-engineer-ii-coreweave-823006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Dallas, TX · $165k – $220k |
 | [DevOps Engineer (Observability)](https://o11y.jobs/jobs/devops-engineer-observability-twilio-507111?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Twilio | Remote |
 | [Systems Reliability Engineer (SRE), Edge](https://o11y.jobs/jobs/systems-reliability-engineer-sre-edge-cloudflare-494821?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Cloudflare | Hybrid · $150k – $240k |

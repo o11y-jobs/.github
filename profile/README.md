@@ -2,15 +2,18 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-29 · 100 open roles_
+_Last updated: 2026-12-30 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-platform-engineer-risc-v-tenstorrent-016007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
+| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-torq-823004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | Tel Aviv  |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [DevOps Team Lead](https://o11y.jobs/jobs/devops-team-lead-torq-811004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | Tel Aviv |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Senior DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-coralogix-b0759?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
 | [Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)](https://o11y.jobs/jobs/sr-site-reliability-engineer-linux-network-troubleshooting-automation-zscaler-348007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
-| [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Azure DevOps Engineer (LangGraph) (Remote India, Full-time, $14.12/hr) — Turing via AI Gig Scout](https://o11y.jobs/jobs/azure-devops-engineer-langgraph-remote-india-full-time-14-12-hr-turing-via-ai-gi-turing-via-ai-gig-scout-0ba827?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Turing (via AI Gig Scout) | Remote · $1k |
 | [Engineering Manager, Observability](https://o11y.jobs/jobs/engineering-manager-observability-together-ai-449007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | Remote · $250k – $320k |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
@@ -86,7 +89,6 @@ _Last updated: 2026-12-29 · 100 open roles_
 | [Program Manager, Capacity Planning](https://o11y.jobs/jobs/program-manager-capacity-planning-together-ai-512007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | San Francisco · $190k – $220k |
 | [Software Engineer - Backend](https://o11y.jobs/jobs/software-engineer-backend-logicmonitor-411076?utm_source=github&utm_medium=repo&utm_campaign=jobs) | LogicMonitor | Bangalore, India |
 | [Productivity Engineer](https://o11y.jobs/jobs/productivity-engineer-forward-networks-839003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | Santa Clara · $100k – $165k |
-| [Senior Security Engineer, Security Incident Response Team (SIRT)](https://o11y.jobs/jobs/senior-security-engineer-security-incident-response-team-sirt-datadog-485523?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Full-Stack Engineer (Mid-Level): Product Application Team](https://o11y.jobs/jobs/full-stack-engineer-mid-level-product-application-team-logz-io-c7b7b0?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Logz.io | Remote |
 | [Senior Technical Program Manager](https://o11y.jobs/jobs/senior-technical-program-manager-bigpanda-zxzzgm?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $162k – $190k |
 | [Senior Linux Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-linux-platform-engineer-risc-v-tenstorrent-520007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
@@ -104,8 +106,6 @@ _Last updated: 2026-12-29 · 100 open roles_
 | [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 | [Senior IT Client Platform Engineer](https://o11y.jobs/jobs/senior-it-client-platform-engineer-lambda-7ca6f3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Lambda | Remote · $206k – $275k |
-| [Site Reliability Engineer - Client Platform](https://o11y.jobs/jobs/site-reliability-engineer-coinbase-460910?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coinbase | Remote |
-| [Cloud Infrastructure Engineer](https://o11y.jobs/jobs/senior-cloud-infrastructure-engineer-coreweave-795006?utm_source=github&utm_medium=repo&utm_campaign=jobs) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, CA · $139k – $185k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

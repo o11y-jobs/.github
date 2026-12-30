@@ -6,8 +6,8 @@ _Last updated: 2026-12-30 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [Senior Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-platform-engineer-risc-v-tenstorrent-016007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
+| [Senior Platform Engineer, RISC-V](https://o11y.jobs/jobs/senior-platform-engineer-risc-v-tenstorrent-016007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Tenstorrent | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada |
 | [DevOps Engineer](https://o11y.jobs/jobs/devops-engineer-torq-823004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | Tel Aviv  |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [DevOps Team Lead](https://o11y.jobs/jobs/devops-team-lead-torq-811004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Torq | Tel Aviv |

@@ -2,11 +2,15 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2026-12-30 · 100 open roles_
+_Last updated: 2026-12-31 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
 | [Software Engineer (Coralogix AI)](https://o11y.jobs/jobs/software-engineer-coralogix-ai-coralogix-fb254?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Remote |
+| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
+| [DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-groundcover-a2777?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
+| [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-groundcover-8b736?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
+| [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Solutions Engineering Intern](https://o11y.jobs/jobs/solutions-engineering-intern-solarwinds-315005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Cork, Ireland |
@@ -17,7 +21,6 @@ _Last updated: 2026-12-30 · 100 open roles_
 | [Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)](https://o11y.jobs/jobs/sr-site-reliability-engineer-linux-network-troubleshooting-automation-zscaler-348007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Azure DevOps Engineer (LangGraph) (Remote India, Full-time, $14.12/hr) — Turing via AI Gig Scout](https://o11y.jobs/jobs/azure-devops-engineer-langgraph-remote-india-full-time-14-12-hr-turing-via-ai-gi-turing-via-ai-gig-scout-0ba827?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Turing (via AI Gig Scout) | Remote · $1k |
 | [Engineering Manager, Observability](https://o11y.jobs/jobs/engineering-manager-observability-together-ai-449007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Together AI | Remote · $250k – $320k |
-| [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [Senior Software Engineer - Networking](https://o11y.jobs/jobs/senior-software-engineer-networking-new-relic-835008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Customer Care Engineer](https://o11y.jobs/jobs/customer-care-engineer-forward-networks-736003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | UK/Ireland |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
@@ -71,9 +74,7 @@ _Last updated: 2026-12-30 · 100 open roles_
 | [Senior Software Engineer - Agent Framework](https://o11y.jobs/jobs/senior-software-engineer-agent-framework-elastic-495047?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
 | [Senior Software Engineer, AI Observability](https://o11y.jobs/jobs/senior-software-engineer-ai-observability-elastic-494028?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United Kingdom |
 | [Senior Software Engineer, AI SRE](https://o11y.jobs/jobs/senior-software-engineer-ai-sre-bigpanda-cdeaqj?utm_source=github&utm_medium=repo&utm_campaign=jobs) | BigPanda | Remote · $187k – $220k |
-| [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Observability Architect \| France \| Remote](https://o11y.jobs/jobs/observability-architect-france-remote-grafana-labs-332004?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Grafana Labs | Remote |
-| [Low Level Developer](https://o11y.jobs/jobs/low-level-developer-groundcover-84a64?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Content Marketer](https://o11y.jobs/jobs/content-marketer-signoz-39e2b1?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SigNoz | India |
 | [Sr. Site Reliability Engineer, Kubernetes](https://o11y.jobs/jobs/sr-site-reliability-engineer-kubernetes-okta-359941?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Okta | San Francisco, CA, United States · $170k – $234k |
 | [Staff Software Developer - AI](https://o11y.jobs/jobs/staff-software-developer-ai-auvik-536002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Auvik | Home-based: Canada · CA$160k – CA$208k |
@@ -105,7 +106,6 @@ _Last updated: 2026-12-30 · 100 open roles_
 | [Manager I, Engineering - Portal](https://o11y.jobs/jobs/manager-i-engineering-portal-datadog-473350?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Datadog | New York, New York, USA · $200k – $250k |
 | [Senior Site Reliability Engineer](https://o11y.jobs/jobs/senior-site-reliability-engineer-fastly-471893?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Fastly | Remote |
 | [Senior Software Engineer - Mobile](https://o11y.jobs/jobs/senior-software-engineer-mobile-splunk-032077?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
-| [Software Engineer - Mobile](https://o11y.jobs/jobs/software-engineer-mobile-splunk-032074?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bratislava, Slovakia |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

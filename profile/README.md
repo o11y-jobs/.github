@@ -6,6 +6,7 @@ _Last updated: 2027-01-01 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [Senior Technical Architect (Remote, Contract) — Micro1 via AI Gig Scout](https://o11y.jobs/jobs/senior-technical-architect-remote-contract-micro1-via-ai-gig-scout-micro1-via-ai-gig-scout-51e596?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Micro1 (via AI Gig Scout) | Remote |
 | [Threat Intelligence Analyst](https://o11y.jobs/jobs/threat-intelligence-analyst-coralogix-33e4b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-groundcover-a2777?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
@@ -105,7 +106,6 @@ _Last updated: 2027-01-01 · 100 open roles_
 | [Customer Architect Observability](https://o11y.jobs/jobs/customer-architect-observability-elastic-313426?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Barcelona, Spain |
 | [Principal Infrastructure Architect, Curriculum (Platform Engineering)](https://o11y.jobs/jobs/principal-infrastructure-architect-curriculum-platform-engineering-elastic-469190?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | France; Germany; Italy; Spain; The Netherlands; United Kingdom · €78k – €148k |
 | [Senior Manager, Customer Architecture](https://o11y.jobs/jobs/senior-manager-customer-architecture-elastic-011779?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $129k – $204k |
-| [Senior Software Engineer - Search Engineering - Elasticsearch](https://o11y.jobs/jobs/senior-software-engineer-search-engineering-elasticsearch-elastic-476465?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Greece; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom · €56k – €138k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.

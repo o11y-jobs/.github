@@ -2,16 +2,16 @@
 
 Curated open roles in observability, OpenTelemetry, Prometheus, Grafana, tracing, metrics, logs, SRE and platform engineering. Auto-updated from [o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs).
 
-_Last updated: 2027-01-01 · 100 open roles_
+_Last updated: 2027-01-02 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Threat Intelligence Analyst](https://o11y.jobs/jobs/threat-intelligence-analyst-coralogix-33e4b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Senior Technical Architect (Remote, Contract) — Micro1 via AI Gig Scout](https://o11y.jobs/jobs/senior-technical-architect-remote-contract-micro1-via-ai-gig-scout-micro1-via-ai-gig-scout-51e596?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Micro1 (via AI Gig Scout) | Remote |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
 | [DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-groundcover-a2777?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-groundcover-8b736?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Solutions Engineering Intern](https://o11y.jobs/jobs/solutions-engineering-intern-solarwinds-315005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Cork, Ireland |

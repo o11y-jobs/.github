@@ -6,11 +6,12 @@ _Last updated: 2027-01-02 · 100 open roles_
 
 | Role | Company | Details |
 | --- | --- | --- |
-| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Software Engineering Technical Leader, Account Management - ThousandEyes (Hybrid)](https://o11y.jobs/jobs/software-engineering-technical-leader-account-management-thousandeyes-hybrid-splunk-032824?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Austin, Texas, US |
 | [Automation Engineer](https://o11y.jobs/jobs/automation-engineer-coralogix-4a570?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
 | [Threat Intelligence Analyst](https://o11y.jobs/jobs/threat-intelligence-analyst-coralogix-33e4b?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | Gurugram |
-| [Senior Technical Architect (Remote, Contract) — Micro1 via AI Gig Scout](https://o11y.jobs/jobs/senior-technical-architect-remote-contract-micro1-via-ai-gig-scout-micro1-via-ai-gig-scout-51e596?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Micro1 (via AI Gig Scout) | Remote |
 | [Developer Advocate](https://o11y.jobs/jobs/developer-advocate-coralogix-47774?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Coralogix | London, UK |
+| [AI Software Engineer](https://o11y.jobs/jobs/ai-software-engineer-komodor-4e47c?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Komodor | Remote |
+| [Senior Technical Architect (Remote, Contract) — Micro1 via AI Gig Scout](https://o11y.jobs/jobs/senior-technical-architect-remote-contract-micro1-via-ai-gig-scout-micro1-via-ai-gig-scout-51e596?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Micro1 (via AI Gig Scout) | Remote |
 | [DevSecOps Engineer](https://o11y.jobs/jobs/devsecops-engineer-groundcover-a2777?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Backend Engineer](https://o11y.jobs/jobs/backend-engineer-groundcover-8b736?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
 | [Frontend Engineer](https://o11y.jobs/jobs/frontend-engineer-groundcover-b7635?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Groundcover | Tel Aviv |
@@ -25,7 +26,7 @@ _Last updated: 2027-01-02 · 100 open roles_
 | [Principal Software Engineer – Telemetry & Distributed Systems](https://o11y.jobs/jobs/principal-software-engineer-telemetry-distributed-systems-zscaler-366007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote · $212k – $265k |
 | [Senior Software Engineer - Networking](https://o11y.jobs/jobs/senior-software-engineer-networking-new-relic-835008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | New Relic | Bangalore, India |
 | [Customer Care Engineer](https://o11y.jobs/jobs/customer-care-engineer-forward-networks-736003?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Forward Networks | UK/Ireland |
-| [Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search)](https://o11y.jobs/jobs/senior-technical-program-manager-gpu-cloud-capacity-planning-agentic-search-nebius-575101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Nebius | Amsterdam, Netherlands |
+| [Senior Technical Program Manager – GPU & Cloud Capacity Planning (Agentic Search)](https://o11y.jobs/jobs/senior-technical-program-manager-gpu-cloud-capacity-planning-agentic-search-nebius-575101?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Nebius | Amsterdam, Netherlands; London, United Kingdom |
 | [Principal DevOps Engineer](https://o11y.jobs/jobs/principal-devops-engineer-zscaler-621007?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Zscaler | Remote |
 | [Senior Customer Reliability Engineer](https://o11y.jobs/jobs/senior-customer-reliability-engineer-vultr-aaadf2?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $150k – $165k |
 | [Customer Reliability Engineer](https://o11y.jobs/jobs/customer-reliability-engineer-vultr-21c9d3?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Vultr | Remote · $135k – $150k |
@@ -34,9 +35,9 @@ _Last updated: 2027-01-02 · 100 open roles_
 | [Senior Staff Security Engineer](https://o11y.jobs/jobs/senior-staff-security-engineer-sysdig-ab3587?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Sysdig | Remote |
 | [Senior Software Engineer with AI](https://o11y.jobs/jobs/senior-software-engineer-with-ai-solarwinds-912005?utm_source=github&utm_medium=repo&utm_campaign=jobs) | SolarWinds | Krakow, Poland |
 | [Senior Site Reliability Engineer – Kubernetes, AWS, Kafka & Cassandra from 7+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-kubernetes-aws-kafka-cassandra-from-7-years-splunk-034300?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
-| [Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-python-go-aws-cloud-infrastructure-observabilit-splunk-034303?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
+| [Senior Site Reliability Engineer – Python/Go, AWS, Cloud Infrastructure & Observability from 4+ Years](https://o11y.jobs/jobs/senior-site-reliability-engineer-python-go-aws-cloud-infrastructure-observabilit-splunk-034303?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Site Reliability Engineer – Observability, AWS/GCP, Kubernetes, Python/Golang from 5+ Years](https://o11y.jobs/jobs/site-reliability-engineer-observability-aws-gcp-kubernetes-python-golang-from-5--splunk-034337?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
-| [Technical Leader – SRE & Cloud Infrastructure \| Kubernetes, AWS/GCP, Python from 10+ Years](https://o11y.jobs/jobs/technical-leader-sre-cloud-infrastructure-kubernetes-aws-gcp-python-from-10-year-splunk-034200?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Bangalore, India |
+| [Technical Leader – SRE & Cloud Infrastructure \| Kubernetes, AWS/GCP, Python from 10+ Years](https://o11y.jobs/jobs/technical-leader-sre-cloud-infrastructure-kubernetes-aws-gcp-python-from-10-year-splunk-034200?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | 2 Locations |
 | [Technical Incident Manager, Safeguards](https://o11y.jobs/jobs/technical-incident-manager-safeguards-anthropic-005008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Anthropic | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 | [Sr. Staff Certification Platform Engineer](https://o11y.jobs/jobs/sr-staff-certification-platform-engineer-databricks-166002?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Databricks | United States · $129k – $199k |
 | [Senior Software Engineer (Go/C++), Security Foundations Engineering - Splunk](https://o11y.jobs/jobs/senior-software-engineer-go-c-security-foundations-engineering-splunk-splunk-035143?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Splunk | Krakow, Poland |
@@ -105,7 +106,6 @@ _Last updated: 2027-01-02 · 100 open roles_
 | [Forward Deployed Engineer](https://o11y.jobs/jobs/forward-deployed-engineer-honeycomb-206008?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Honeycomb | Remote · £96k – £109k |
 | [Customer Architect Observability](https://o11y.jobs/jobs/customer-architect-observability-elastic-313426?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | Barcelona, Spain |
 | [Principal Infrastructure Architect, Curriculum (Platform Engineering)](https://o11y.jobs/jobs/principal-infrastructure-architect-curriculum-platform-engineering-elastic-469190?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | France; Germany; Italy; Spain; The Netherlands; United Kingdom · €78k – €148k |
-| [Senior Manager, Customer Architecture](https://o11y.jobs/jobs/senior-manager-customer-architecture-elastic-011779?utm_source=github&utm_medium=repo&utm_campaign=jobs) | Elastic | United States · $129k – $204k |
 
 ---
 Browse all roles, filter by stack, or get them by email at **[o11y.jobs](https://o11y.jobs?utm_source=github&utm_medium=repo&utm_campaign=jobs)**.
